@@ -27,14 +27,18 @@ Fail Conditions:
 
 ### Scope
 - The MVP game is a single episode (the final game contains 12).
-- Each episode** consists of four weeks of play.
+- Each episode consists of four weeks of play.
 
 ### Play
 - Each week consists of 7 days.
 - Each day consists of 1 event.
 - Each event poses a question to the player.
 - Each event has 2 answer options: Like or Dislike.
-- Each answer directly affects on of the 4 Founder KPI resources in the game: Productivity, Savings, Energy, Mindfulness.
+- Each answer directly affects on of the 4 Founder KPI resources in the game: 
+-- Productivity
+-- Savings
+-- Energy
+-- Mindfulness.
 - The player begins the episode with the following Founder KPI rating: Productivity: 100%, Savings: $5,000, Energy: 100%, Mindfulness 100%.
 - The game is over when any Founder KPI rating drops to 0.
 
