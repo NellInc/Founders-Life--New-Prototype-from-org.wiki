@@ -82,7 +82,7 @@ Their performance is reviewed as follows:
 - Founder Points = Productivity + Energy + Mindfulness + Savings + Days as Founder * Founder Level
 
 Rating | Formula
-				------------ | -------------
+------------ | -------------
 Productivity Rating | % Remaining converted into a rounded number
 Energy | % Remaining converted into a rounded number
 Mindfulness | % Remaining converted into a rounded number
