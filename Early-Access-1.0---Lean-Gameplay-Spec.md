@@ -48,13 +48,21 @@ Fail Conditions:
 
 ### Events
 - Each event belongs to a specific Founder KPI 'bucket' (e.g. Productivity), the event narrative is themed accordingly. 
+
+[INSERT EVENT IMAGE #1]
+
 - In the MVP the player encounters are 28 events (7 per week).
+
+[INSERT EVENT IMAGE #2]
+
 - Each event is randomly selected from any of the four Founder KPI buckets.
 - In total, there are 25 events per bucket.
+
+[INSERT EVENT IMAGE #3]
+
 - Each week contains at least one event from each of the four buckets.
 - Two consecutive events cannot be drawn from the same bucket.
 - When an event has been used in play, it is discarded (i.e. no events are repeated in a single game).
-
 
 ### Portioning
 -  A week is complete when the player completes one full week of play without having any of their Founder KPI ratings drop to 0.
@@ -72,6 +80,16 @@ Their performance is reviewed as follows:
 - Founder Level = Current XP Rating 
 ←-FINAL TOTAL-→ 
 - Founder Points = Productivity + Energy + Mindfulness + Savings + Days as Founder * Founder Level
+
+Rating | Formula
+				------------ | -------------
+Productivity Rating | % Remaining converted into a rounded number
+Energy | % Remaining converted into a rounded number
+Mindfulness | % Remaining converted into a rounded number
+Savings | $ Remaining converted into a rounded number
+Days as Founder | Rolling days as founder tally
+Founder Level | Current XP Rating 
+**Founder Points** | Productivity + Energy + Mindfulness + Savings + Days as Founder * Founder Level
 
 Their performance is converted into Founder Points. Founder Points are the 'currency' used to manage the player's XP rating.
 
