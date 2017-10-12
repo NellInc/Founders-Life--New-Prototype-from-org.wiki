@@ -21,7 +21,7 @@ The following Founder KPIs are displayed as figures and are uncapped:
 - Savings
 
 Fail Conditions:
-- When any of your Founder KPIs drop to zero, then it's game over.
+- When any of your Founder KPIs drop to 0, then it's game over.
 
 ## Rules
 
@@ -54,6 +54,7 @@ Fail Conditions:
 - Each week contains at least one event from each of the four buckets.
 - Two consecutive events cannot be drawn from the same bucket.
 - When an event has been used in play, it is discarded (i.e. no events are repeated in a single game).
+
 
 ### Portioning
 -  A week is complete when the player completes one full week of play without having any of their Founder KPI ratings drop to 0.
