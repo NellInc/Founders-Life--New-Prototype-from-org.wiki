@@ -1,21 +1,21 @@
 # Early Access 1.0 - Lean Production Spec
 
-# _What is Founder Life?_
+## _What is Founder Life?_
 Founder Life is a casual sim game about the life of a founder.
 
 It is _not_ a startup simulation or resource management game. Founder Life is less concerned by the functional detail of startups and more interested in the human aspect of founders and their constant struggle to balance wealth, health and inner happiness.
 
-# _What are we trying to achieve with Early Access 1.0?_
+## _What are we trying to achieve with Early Access 1.0?_
 We want to prove that a single, short-form 'episode' (session runtime: 10 minutes) of Founder Life entertains, engages and educates players. 
 
 This is a 1.0 so we _will_ be embarrassed - it uses minimal but appropriate audio, video and content placeholders - but it will be a holistic, contextual bite-sized experience that can be played and enjoyed without hand-holding or apology (and measured and critiqued accordingly).
 
-# _What's our Early Access MVP 1.0 development approach?_
+## _What's our Early Access MVP 1.0 development approach?_
 Rapid but measured iteration. 
 
 We work 'up and out' in lateral layers - from core play upwards and outwards - to build our ['skateboard'](http://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp) version of Founder Life.
 
-# _What is the Early Access MVP 1.0 definition of done?_
+## _What is the Early Access MVP 1.0 definition of done?_
 Early Access 1.0 is done - shippable - when we meet the following expectations:
 1. The core loop is clear, concise and compelling
 2. The events entertain, engage and educate
@@ -38,9 +38,9 @@ Early Access 1.0 is done - shippable - when we meet the following expectations:
 * We know what would be required to create a full-blown version.
 * We know that constructing a full-blown version is achievable and manageable. 
 
-# _How will Early Access MVP 1.0 be distributed?_
+## _How will Early Access MVP 1.0 be distributed?_
 
-# _What's our iteration path?_
+## _What's our iteration path?_
 1. We nail a core play loop:
 * Engaging events: actions, interactions, reactions
 * Engaging progression: preview, review, rewards
