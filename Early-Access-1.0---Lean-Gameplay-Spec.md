@@ -122,6 +122,7 @@ Founder Level 10 | "Founder Level 10 Founderpedia Bite-Sized Wisdom [Placeholder
 Based on their weekly performance, player's receive contextual advice -  - from Nell prior to the beginning of the next week (eg. if they ended the week with a poor Energy rating, Nell will tell them, “Being a founder is physically tough, you need to proactively manage your energy.”.)
 
 Performance Feedback:
+
 KPI Status | KPIs | Dialogue
 ------------ | ------------- | -------------
 If <30% | #Productivity | Being a founder demands vision *and* momentum, you need to start being ruthless with your focus.”
