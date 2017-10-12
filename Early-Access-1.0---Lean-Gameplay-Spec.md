@@ -39,7 +39,11 @@ Fail Conditions:
     - Savings
     - Energy
     - Mindfulness.
-- The player begins the episode with the following Founder KPI rating: Productivity: 100%, Savings: $5,000, Energy: 100%, Mindfulness 100%.
+- The player begins the episode with the following Founder KPI rating: 
+    - Productivity: 100%
+    - Savings: $5,000 
+    - Energy: 100% 
+    - Mindfulness 100%.
 - The game is over when any Founder KPI rating drops to 0.
 
 ### Events
