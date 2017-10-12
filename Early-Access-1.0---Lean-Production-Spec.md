@@ -38,7 +38,15 @@ Early Access 1.0 is done - shippable - when we meet the following expectations:
 * We know what would be required to create a full-blown version.
 * We know that constructing a full-blown version is achievable and manageable. 
 
-## _How will Early Access MVP 1.0 be distributed?_
+## _How will Early Access 1.0 be distributed?_
+We will distribute via [itch.io](https://itch.io/). It is a low-friction way of getting distributing the game that makes it 'seem like a real thing'. It also allows us to update with minimum fuss and, potentially, attract some passing players too.
+
+Early Access 1.0 will be for PC and Mac only.
+
+Links:
+[Platform Homepage](https://itch.io/)
+[Developer Homepage](https://itch.io/developers)
+[Developer FAQ](https://itch.io/docs/creators/faq)
 
 ## _What's our iteration path?_
 1. We nail a core play loop:
@@ -68,4 +76,4 @@ Early Access 1.0 is done - shippable - when we meet the following expectations:
 9. We baseline and document production processes (e.g. event creation) and requirements (e.g. full visual requirements w/ reference mood boards).
 10. We work hard to understand the _actual_ player experience and use that inform how we move forward.
 11. We build an Early Access iteration path, based on lessons learned.
-12. We build a 'Alpha' production plan based on baselines and design pivots.
+12. We build an 'Alpha' production plan based on baselines and design pivots.
