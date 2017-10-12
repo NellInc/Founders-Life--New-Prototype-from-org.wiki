@@ -123,6 +123,7 @@ Based on their weekly performance, player's receive contextual advice -  - from 
 
 Performance Feedback:
 KPI Status | KPIs | Dialogue
+------------ | ------------- | -------------
 If <30% | #Productivity | Being a founder demands vision *and* momentum, you need to start being ruthless with your focus.”
 If <30% | #Energy | “Being a founder is physically tough, you need to proactively manage your energy.”
 If <30% | #Mindfulness | “Being a founder is mentally exhausting, you need to be mindful of your mental well-being.”
