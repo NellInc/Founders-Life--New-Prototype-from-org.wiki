@@ -53,10 +53,10 @@ Fail Conditions:
 
 - In the MVP the player encounters are 28 events (7 per week).
 
-[INSERT EVENT IMAGE #2]
-
 - Each event is randomly selected from any of the four Founder KPI buckets.
-- In total, there are 25 events per bucket.
+- In total, there are 24 events per bucket.
+- 12 of which are Major Events (large postive/negative consequence)
+- 12 of which are Minor Events (small positive/negative consequence)
 
 [INSERT EVENT IMAGE #3]
 
