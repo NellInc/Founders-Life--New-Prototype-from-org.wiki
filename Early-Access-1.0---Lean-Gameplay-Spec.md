@@ -103,27 +103,32 @@ Founder Level 8 | "Raising Series A" | 5,000,000 - 9,999,999 FP
 Founder Level 9 | "Preparing for IPO" | 5,000,000 - 9,999,999 FP
 Founder Level 10 | "Unleashing a Unicorn" | 10,000,000 +
 
-Levelling up an XP unlocks the following:
+When a player breaks through the max, they level up to the next level. Levelling up an XP unlocks the following:
 - A scoring multiplier (ie. XP 2 gives the player an x2 multiplier)
 - A Founderpedia Achievement:
 
 Founder Level | Achievement Dialogue | Achievement Icon Colour
 ------------ | ------------- | -------------
-Founder Level 1 | "Founder Level 1 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Yellow
-Founder Level 2 | "Founder Level 2 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Orange
-Founder Level 3 | "Founder Level 3 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Maroon
-Founder Level 4 | "Founder Level 4 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Lime
-Founder Level 5 | "Founder Level 5 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Aqua
-Founder Level 6 | "Founder Level 6 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Blue
-Founder Level 7 | "Founder Level 7 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Navy
-Founder Level 8 | "Founder Level 8 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Silver
-Founder Level 9 | "Founder Level 9 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Fuchasia
+Founder Level 1 | "Founder Level 1 Founderpedia Bite-Sized Wisdom - Founder vs. Entrepreneur" | Yellow
+Founder Level 2 | "Founder Level 2 Founderpedia Bite-Sized Wisdom - Creators, Farmers & Nestors" | Orange
+Founder Level 3 | "Founder Level 3 Founderpedia Bite-Sized Wisdom - The Founder Virtue" | Maroon
+Founder Level 4 | "Founder Level 4 Founderpedia Bite-Sized Wisdom - The Founder's Tightrope" | Lime
+Founder Level 5 | "Founder Level 5 Founderpedia Bite-Sized Wisdom - Placeholder" | Aqua
+Founder Level 6 | "Founder Level 6 Founderpedia Bite-Sized Wisdom - Placeholder" | Blue
+Founder Level 7 | "Founder Level 7 Founderpedia Bite-Sized Wisdom - Placeholder" | Navy
+Founder Level 8 | "Founder Level 8 Founderpedia Bite-Sized Wisdom - Placeholder" | Silver
+Founder Level 9 | "Founder Level 9 Founderpedia Bite-Sized Wisdom - Placeholder" | Fuchsia
+
 Founder Level 10 | "Founder Level 10 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Olive
 
 Notes:
 - Hex values for colours can be referenced [here](http://clrs.cc)
-- Trophy icon asset pack (with transparent background) can be sourced from 
+- Trophy icon asset pack (with transparent background) can be downloaded from:  
+[Achievement-Icons.zip](https://github.com/NellWatson/Founders-Life--New-Prototype/files/1385377/Achievement-Icons.zip)  
 
+Founderpedia Trophy Cabinet
+The Founderpedia achievements - from which you can click through to their wisdom - are stored in a Trophy Cabinet with the following design:
+[tbc, low priority]
 
 ### Feedback
 Based on their weekly performance, player's receive contextual advice -  - from Nell prior to the beginning of the next week 
