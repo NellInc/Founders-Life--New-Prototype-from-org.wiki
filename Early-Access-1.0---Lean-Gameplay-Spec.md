@@ -58,7 +58,7 @@ Fail Conditions:
 - 12 of which are Major Events (large positive/negative consequence)
 - 12 of which are Minor Events (small positive/negative consequence)
 
-![Founder Life Event Buckets 02](https://drive.google.com/file/d/0B8XOghYGT2qOQzBVN0NNMTZ5d0U/view?usp=sharing)
+![founder-life-events-b](https://user-images.githubusercontent.com/7693171/31582314-1c985e52-b191-11e7-9856-5593013e5a33.png)
 
 - Each week contains at least one event from each of the four buckets.
 - Two consecutive events cannot be drawn from the same bucket.
