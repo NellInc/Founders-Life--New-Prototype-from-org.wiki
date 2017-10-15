@@ -204,30 +204,34 @@ Icon packs for Productivity, Energy, Mindfulness and Like/Dislike are downloaded
 [tbc, low priority]
 
 03. Play Preview
-[***INSERT***]
+[tbc, low priority]
 
 04. Play
 
-04a. Play: Encounter Event > Make Decision > Observe Consequences > End of Week
-[***INSERT***]
+a) Encounter Event
+![play 01 event](https://user-images.githubusercontent.com/7693171/31584529-2f915a38-b1c1-11e7-9136-9aedd989e773.png)
 
-[***INSERT***]
+b) Take Action
+![play 02 action](https://user-images.githubusercontent.com/7693171/31584540-59dd259c-b1c1-11e7-9379-502087ee710f.png)
 
-[***INSERT***]
+c) Observe Consequences
+![play 03 consequence](https://user-images.githubusercontent.com/7693171/31584542-651407a0-b1c1-11e7-8e71-42666b3a61c6.png)
 
-[***INSERT***]
+d) End of Week Ceremony
+![play 04 end of week](https://user-images.githubusercontent.com/7693171/31584548-74dfcaa2-b1c1-11e7-84b0-c386bef39ff0.png)
 
 5. Play: Game Over
-[***INSERT***]
+![game over ceremony](https://user-images.githubusercontent.com/7693171/31584656-9be44248-b1c3-11e7-9368-5a1355c94459.png)
 
-05. Play Review. A) Performance Review. B) Performance Feedback
+06. Play Review. 
+a) Performance Review
+![game review a](https://user-images.githubusercontent.com/7693171/31584884-64399ab4-b1c8-11e7-80cd-cd626cb127ab.png)
 
-[***INSERT***]
+b) XP Review Feedback
+![game review b](https://user-images.githubusercontent.com/7693171/31584889-700077b4-b1c8-11e7-90b2-5c82ded35c28.png)
 
-[***INSERT***]
+c) Performance Feedback
+![performance review ceremony](https://user-images.githubusercontent.com/7693171/31584892-7e41ae2e-b1c8-11e7-9d83-899983fd18fc.png)
 
-06. Major Ceremony: XP Level Up 
-[***INSERT***]
-
-07. FounderPedia Repo
+08. FounderPedia Repo
 [tbc, low priority]
