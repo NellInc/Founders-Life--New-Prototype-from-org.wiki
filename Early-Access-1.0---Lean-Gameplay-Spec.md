@@ -49,7 +49,7 @@ Fail Conditions:
 ### Events
 - Each event belongs to a specific Founder KPI 'bucket' (e.g. Productivity), the event narrative is themed accordingly. 
 
-[INSERT EVENT IMAGE #1]
+![Founder Life Event Buckets 01](https://drive.google.com/file/d/0B8XOghYGT2qOX1dyVzQ2bDAwZmc/view?usp=sharing)
 
 - In the MVP the player encounters are 28 events (7 per week).
 
@@ -58,7 +58,7 @@ Fail Conditions:
 - 12 of which are Major Events (large postive/negative consequence)
 - 12 of which are Minor Events (small positive/negative consequence)
 
-[INSERT EVENT IMAGE #3]
+![Founder Life Event Buckets 02](https://drive.google.com/file/d/0B8XOghYGT2qOQzBVN0NNMTZ5d0U/view?usp=sharing)
 
 - Each week contains at least one event from each of the four buckets.
 - Two consecutive events cannot be drawn from the same bucket.
