@@ -23,6 +23,8 @@ The following Founder KPIs are displayed as figures and are uncapped:
 Fail Conditions:
 - When any of your Founder KPIs drop to 0, then it's game over.
 
+
+
 ## Rules
 
 ### Scope
