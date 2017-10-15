@@ -203,9 +203,6 @@ Icon packs for Productivity, Energy, Mindfulness and Like/Dislike are downloaded
 
 [***INSERT***]
 
-04d. Play: End of Week
-[***INSERT***]
-
 5. Play: Game Over
 [***INSERT***]
 
