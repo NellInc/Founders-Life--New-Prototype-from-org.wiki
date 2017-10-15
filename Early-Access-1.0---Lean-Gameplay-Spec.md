@@ -51,7 +51,7 @@ Fail Conditions:
 ### Events
 - Each event belongs to a specific Founder KPI 'bucket' (e.g. Productivity), the event narrative is themed accordingly. 
 
-![Founder Life Event Buckets 01](https://www.dropbox.com/s/7v6a0i9aa518oa6/Founder-Life-Events-A.png?dl=0)
+![Founder Life Event Buckets 01](https://www.dropbox.com/s/7v6a0i9aa518oa6/Founder-Life-Events-A.png)
 
 - In the MVP the player encounters are 28 events (7 per week).
 
