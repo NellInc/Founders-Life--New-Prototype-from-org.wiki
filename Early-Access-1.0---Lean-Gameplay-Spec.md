@@ -194,31 +194,29 @@ Icon packs for Productivity, Energy, Mindfulness and Like/Dislike are downloaded
 
 04. Play
 
-04a. Play: Encounter Event
+04a. Play: Encounter Event > Make Decision > Observe Consequences > End of Week
 [***INSERT***]
 
-04b. Play: Make Decision
 [***INSERT***]
 
-04c. Play: Observe Consequences
+[***INSERT***]
+
 [***INSERT***]
 
 04d. Play: End of Week
 [***INSERT***]
 
-04e. Play: Game Over
+5. Play: Game Over
 [***INSERT***]
 
-05. Play Review
+05. Play Review. A) Performance Review. B) Performance Feedback
 
-05a. Play Review: Performance Review
 [***INSERT***]
 
-05b. Play Review: Performance Feedback
 [***INSERT***]
 
-06c. Major Ceremony: XP Level Up 
+06. Major Ceremony: XP Level Up 
 [***INSERT***]
 
 07. FounderPedia Repo
-[***INSERT***]
+[tbc, low priority]
