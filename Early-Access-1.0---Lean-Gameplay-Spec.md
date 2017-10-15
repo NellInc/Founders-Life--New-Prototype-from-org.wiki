@@ -1,7 +1,5 @@
 # Early Access 1.0 Lean Gameplay Spec
 
-![](https://brkeogh.files.wordpress.com/2017/07/whoelsemakesvideogames-001.jpeg?w=584)
-
 ## Objective
 Survive for 4 weeks of your founder life (note: 52 weeks in full version)
 
@@ -51,13 +49,13 @@ Fail Conditions:
 ### Events
 - Each event belongs to a specific Founder KPI 'bucket' (e.g. Productivity), the event narrative is themed accordingly. 
 
-![Founder Life Event Buckets 01](https://www.dropbox.com/s/7v6a0i9aa518oa6/Founder-Life-Events-A.png)
+![founder-life-events-a](https://user-images.githubusercontent.com/7693171/31582307-01483000-b191-11e7-80aa-91a0850ea11b.png)
 
 - In the MVP the player encounters are 28 events (7 per week).
 
 - Each event is randomly selected from any of the four Founder KPI buckets.
 - In total, there are 24 events per bucket.
-- 12 of which are Major Events (large postive/negative consequence)
+- 12 of which are Major Events (large positive/negative consequence)
 - 12 of which are Minor Events (small positive/negative consequence)
 
 ![Founder Life Event Buckets 02](https://drive.google.com/file/d/0B8XOghYGT2qOQzBVN0NNMTZ5d0U/view?usp=sharing)
