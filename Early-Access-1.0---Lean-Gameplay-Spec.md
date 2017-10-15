@@ -7,10 +7,10 @@ Survive for 4 weeks of your founder life (note: 52 weeks in full version)
 React to events by liking or disliking to choose your own founder adventure.
 
 Your reaction to each event has a direct impact - sometimes positive, sometimes negative - on your Founder KPIs:
-- Productivity (Your Startup)
-- Savings (Your Bootstrapping Runway)
-- Energy (Your Physical Health)
-- Mindfulness (Your Mental Health).
+- Productivity (Your Startup Wellbeing)
+- Savings (Your Financial Wellbeing)
+- Energy (Your Physical Wellbeing)
+- Mindfulness (Your Mental Wellbeing).
 
 The following Founder KPIs are displayed as 'power bars' and are capped at 100%:
 - Productivity
@@ -22,8 +22,6 @@ The following Founder KPIs are displayed as figures and are uncapped:
 
 Fail Conditions:
 - When any of your Founder KPIs drop to 0, then it's game over.
-
-
 
 ## Rules
 
@@ -66,6 +64,8 @@ Fail Conditions:
 - Two consecutive events cannot be drawn from the same bucket.
 - When an event has been used in play, it is discarded (i.e. no events are repeated in a single game).
 
+[***INSERT EVENTS LINK***]
+
 ### Portioning
 -  A week is complete when the player completes one full week of play without having any of their Founder KPI ratings drop to 0.
 - An episode is complete when the player completes four full weeks of play without having any of their Founder KPI ratings drop to 0.
@@ -107,18 +107,23 @@ Levelling up an XP unlocks the following:
 - A scoring multiplier (ie. XP 2 gives the player an x2 multiplier)
 - A Founderpedia Achievement:
 
-Founder Level | Achievement Dialogue | Achievement Icon
+Founder Level | Achievement Dialogue | Achievement Icon Colour
 ------------ | ------------- | -------------
-Founder Level 1 | "Founder Level 1 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
-Founder Level 2 | "Founder Level 2 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
-Founder Level 3 | "Founder Level 3 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
-Founder Level 4 | "Founder Level 4 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
-Founder Level 5 | "Founder Level 5 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
-Founder Level 6 | "Founder Level 6 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
-Founder Level 7 | "Founder Level 7 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
-Founder Level 8 | "Founder Level 8 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
-Founder Level 9 | "Founder Level 9 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
-Founder Level 10 | "Founder Level 10 Founderpedia Bite-Sized Wisdom [Placeholder]" | TBC
+Founder Level 1 | "Founder Level 1 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Yellow
+Founder Level 2 | "Founder Level 2 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Orange
+Founder Level 3 | "Founder Level 3 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Maroon
+Founder Level 4 | "Founder Level 4 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Lime
+Founder Level 5 | "Founder Level 5 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Aqua
+Founder Level 6 | "Founder Level 6 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Blue
+Founder Level 7 | "Founder Level 7 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Navy
+Founder Level 8 | "Founder Level 8 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Silver
+Founder Level 9 | "Founder Level 9 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Fuchasia
+Founder Level 10 | "Founder Level 10 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Olive
+
+Notes:
+- Hex values for colours can be referenced [here](http://clrs.cc)
+- Trophy icon asset pack (with transparent background) can be sourced from 
+
 
 ### Feedback
 Based on their weekly performance, player's receive contextual advice -  - from Nell prior to the beginning of the next week 
@@ -144,3 +149,71 @@ If <30% | #Energy, #Mindfulness and #Productivity | "Wow, things are almost spin
 If <30% | #Savings, #Mindfulness and #Productivity | "Wow, things are almost spinning out of control. You need to take a step back and start focusing on what's really important in your startup and your life. Try and eliminate all other distractions."
 If <30% | #Savings, #Mindfulness, #Energy and #Productivity | "Wow, things are almost spinning out of control. You need to take a step back and start focusing on what's really important in your startup and your life. Try and eliminate all other distractions."
 Else | (e.g. Founder KPIs are all >30%) | "Congratulations, things are going great. But don't get complacent, founder life is a constant tension between taking care of your business and taking care of yourself."
+
+## Information Design
+The game employs a uniform User Interface throughout play to maximise player convenience and minimise development labour.
+
+**Standard User Interface of Play**
+![early-access-ui](https://user-images.githubusercontent.com/7693171/31583354-2dffbac2-b1ab-11e7-9d1e-2e8367e2c799.png)
+
+**Annotated User Interface of Play**
+![early-access-ui-annotated](https://user-images.githubusercontent.com/7693171/31583358-4067597c-b1ab-11e7-93d3-1fb4bedb06f4.png)
+
+Key:
+
+UI Note # | Name | Purpose | Icon
+------------ | ------------- | ------------- | -------------
+1 | Days as Founder indicator | Shows a rolling counter of 'days survived as founder', increments by one at the successful conclusion of an event | n/a
+2 | Productivity indicator | Shows the current level of Productivity (startup wellbeing) | ![rocket-50](https://user-images.githubusercontent.com/7693171/31583369-78493d74-b1ab-11e7-8a85-9e5d78c2fd23.png)
+3 | Energy indicator | Shows the current level of Energy (physical wellbeing)  | ![charge_battery-50](https://user-images.githubusercontent.com/7693171/31583371-83197732-b1ab-11e7-8acf-de1be8e1016f.png)
+4 | Mindfulness indicator | Shows the current level of Mindfulness (mental wellbeing) Productivity  | ![meditation_guru-50](https://user-images.githubusercontent.com/7693171/31583373-8cf47162-b1ab-11e7-8c75-c0d350cc5c3c.png)
+5 | Savings indicator | Shows the current level of savings | n/a
+6 | Like / Dislike selectors avatar | Allows the player to respond to events by selecting either: Like or Dislike  | Icon
+7 | Character avatar | Avatar of character delivering the current event to the player | n/a
+8 | Dialogue box | Dialogue associated with current event | n/a
+
+Asset Notes:
+Icon packs for Productivity, Energy, Mindfulness and Like/Dislike are downloaded from the link below:
+[FL-Icons.zip](https://github.com/NellWatson/Founders-Life--New-Prototype/files/1385313/FL-Icons.zip)
+
+## Key Scenes
+
+01. Mode Select
+[tbc, low priority]
+
+02. Startup Ceremony
+[tbc, low priority]
+
+03. Play Preview
+[***INSERT***]
+
+04. Play
+
+04a. Play: Encounter Event
+[***INSERT***]
+
+04b. Play: Make Decision
+[***INSERT***]
+
+04c. Play: Observe Consequences
+[***INSERT***]
+
+04d. Play: End of Week
+[***INSERT***]
+
+04e. Play: Game Over
+[***INSERT***]
+
+05. Play Review
+
+05a. Play Review: Performance Review
+[***INSERT***]
+
+05b. Play Review: Performance Feedback
+[***INSERT***]
+
+06c. Major Ceremony: XP Level Up 
+[***INSERT***]
+
+07. FounderPedia Repo
+[***INSERT***]
