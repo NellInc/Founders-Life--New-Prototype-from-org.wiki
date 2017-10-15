@@ -46,6 +46,20 @@ Fail Conditions:
     - Mindfulness 100%.
 - The game is over when any Founder KPI rating drops to 0.
 
+### Game Over
+The game is over when _any_ of the Founder KPI ratings drop to 0.
+
+When the game is over, Nell returns to screen to inform the player of what's happened.
+
+KPI Status | KPIs | Dialogue
+------------ | ------------- | -------------
+<1% | #Productivity | Game over, #NAME. Your Startup Productivity has dropped below zero. You survived #DAYS as a founder.”
+<1% | #Savings | Game over, #NAME. You have run out of savings. You survived #DAYS as a founder.”
+<1% | #Energy | Game over, #NAME. Your Energy level has dropped below zero. You survived #DAYS as a founder.”
+<1% | #Mindfulness | Game over, #NAME. Your Mindfulness level has dropped below zero. You survived #DAYS as a founder.”
+
+![game over ceremony](https://user-images.githubusercontent.com/7693171/31584633-4419ea5e-b1c3-11e7-8aee-009ecaa349d7.png)
+
 ### Events
 - Each event belongs to a specific Founder KPI 'bucket' (e.g. Productivity), the event narrative is themed accordingly. 
 
