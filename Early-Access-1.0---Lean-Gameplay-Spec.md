@@ -1,7 +1,7 @@
 # Early Access 1.0 Lean Gameplay Spec
 
 ## Objective
-Survive for 4 weeks of your founder life (52 weeks in full version)
+Survive for 4 weeks of your founder life (note: 52 weeks in full version)
 
 ## Play
 React to events by liking or disliking to choose your own founder adventure.
