@@ -1,5 +1,7 @@
 # Early Access 1.0 Lean Gameplay Spec
 
+![](https://brkeogh.files.wordpress.com/2017/07/whoelsemakesvideogames-001.jpeg?w=584)
+
 ## Objective
 Survive for 4 weeks of your founder life (note: 52 weeks in full version)
 
