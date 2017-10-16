@@ -78,7 +78,7 @@ KPI Status | KPIs | Dialogue
 - Two consecutive events cannot be drawn from the same category bucket.
 - When an event has been used in play, it is discarded (i.e. no events are repeated in a single game).
 
-NOTE: Please refer to [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1ZQGEFWjuSCgXefhonneAWAiNZtioi-B_C_qm_P_x35w/edit?usp=sharing) for the latest draft of events content.
+NOTE: Please refer to the [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1ZQGEFWjuSCgXefhonneAWAiNZtioi-B_C_qm_P_x35w/edit?usp=sharing) for the latest draft of events content.
 
 ### Portioning
 -  A week is complete when the player completes one full week of play without having any of their Founder KPI ratings drop to 0.
