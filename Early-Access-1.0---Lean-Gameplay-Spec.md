@@ -61,24 +61,24 @@ KPI Status | KPIs | Dialogue
 ![game over ceremony](https://user-images.githubusercontent.com/7693171/31584633-4419ea5e-b1c3-11e7-8aee-009ecaa349d7.png)
 
 ### Events
-- Each event belongs to a specific Founder KPI 'bucket' (e.g. Productivity), the event narrative is themed accordingly. 
+- Each event belongs to a specific Founder KPI category 'bucket' (e.g. Productivity), the event narrative is themed accordingly. 
 
-![founder-life-events-a](https://user-images.githubusercontent.com/7693171/31582307-01483000-b191-11e7-80aa-91a0850ea11b.png)
+![screen shot 2017-10-16 at 11 48 21](https://user-images.githubusercontent.com/7693171/31600598-1e1d4116-b268-11e7-8e16-b14d296de43b.png)
 
 - In the MVP the player encounters are 28 events (7 per week).
 
-- Each event is randomly selected from any of the four Founder KPI buckets.
-- In total, there are 24 events per bucket.
-- 12 of which are Major Events (large positive/negative consequence)
-- 12 of which are Minor Events (small positive/negative consequence)
+- Each event is randomly selected from any of the four Founder KPI category buckets.
+- In total, there are 10 events per category bucket (40 in total).
+- 5 of which are Major Events (large positive/negative consequence)
+- 5 of which are Minor Events (small positive/negative consequence)
 
-![founder-life-events-b](https://user-images.githubusercontent.com/7693171/31582314-1c985e52-b191-11e7-9856-5593013e5a33.png)
+![screen shot 2017-10-16 at 11 48 51](https://user-images.githubusercontent.com/7693171/31600611-2f3c34b6-b268-11e7-9589-e9ea48a9db32.png)
 
 - Each week contains at least one event from each of the four buckets.
-- Two consecutive events cannot be drawn from the same bucket.
+- Two consecutive events cannot be drawn from the same category bucket.
 - When an event has been used in play, it is discarded (i.e. no events are repeated in a single game).
 
-[***INSERT EVENTS LINK***]
+NOTE: Please refer to [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1ZQGEFWjuSCgXefhonneAWAiNZtioi-B_C_qm_P_x35w/edit?usp=sharing) for the latest draft of events content.
 
 ### Portioning
 -  A week is complete when the player completes one full week of play without having any of their Founder KPI ratings drop to 0.
@@ -201,10 +201,14 @@ Icon packs for Productivity, Energy, Mindfulness and Like/Dislike are downloaded
 [tbc, low priority]
 
 02. Startup Ceremony
-[tbc, low priority]
+[tbc, low priority
+- needs to remix current dialogue to incorporate first encounters
+- reduce the Startup emphasis, needless exposition?]
 
 03. Play Preview
-[tbc, low priority]
+[tbc, low priority
+- a 'hero's journey', a map that _feels_ like a journey worth taking
+- what information needs to be incorporated to a) set the context, b) reinforce goals and c) motivate players?]
 
 04. Play
 
@@ -235,3 +239,14 @@ c) Performance Feedback
 
 08. FounderPedia Repo
 [tbc, low priority]
+
+## To be specified
+- Character design (we need a small cast of characters to deliver the events)
+- Ceremony design (we need to itemise all ceremonies - major and minor - and their components)
+- Components list (we need to itemise all components - audio, visual and content)
+- Variables (we need to identify what variables we can 'pull out' to balance the best game)
+
+## Things currently deferred
+- Event consequences affecting multiple KPIs (eg. Energy and Savings)
+- Event branching (eg. Event: Y can only occur if player LIKED Event: X)
+
