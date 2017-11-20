@@ -106,9 +106,9 @@ The XP levels are chunked as follows:
 
 XP Level | Founder Status | Founder Points (FP) Bracket
 ------------ | ------------- | -------------
-Founder Level 1 | "Starting Up" | 1 - 49,999 FP
-Founder Level 2 | "Tiny Traction" | 50,000 - 149,999 FP
-Founder Level 3 | "Incubating" | 150,000 - 249,999 FP
+Founder Level 1 | "Starting Up" | 1 - 9,999 FP
+Founder Level 2 | "Tiny Traction" | 10,000 - 99,999 FP
+Founder Level 3 | "Incubating" | 100,000 - 249,999 FP
 Founder Level 4 | "Problem/Solution Fit" | 250,000 - 499,999 FP
 Founder Level 5 | "Raising Seed" | 500,000 - 999,999 FP
 Founder Level 6 | "Accelerating" | 1,000,000 - 1,999,999 FP
