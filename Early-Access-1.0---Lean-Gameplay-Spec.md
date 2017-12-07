@@ -119,30 +119,67 @@ Founder Level 10 | "Unleashing a Unicorn" | 10,000,000 +
 
 When a player breaks through the max, they level up to the next level. Levelling up an XP unlocks the following:
 - A scoring multiplier (ie. XP 2 gives the player an x2 multiplier)
-- A Founderpedia Achievement:
+- A Founderpedia Achievement.
 
-Founder Level | Achievement Dialogue | Achievement Icon Colour
+### Achievements
+Achievements come in the form of Founderpedia entries, unlocked each time a player levels up their XP.
+
+**Founderpedia Achievements**
+
+Founder Level | Achievement Title | Achievement Icon Colour
 ------------ | ------------- | -------------
-Founder Level 1 | "Founder Level 1 Founderpedia Bite-Sized Wisdom - Founder vs. Entrepreneur" | Yellow
-Founder Level 2 | "Founder Level 2 Founderpedia Bite-Sized Wisdom - Creators, Farmers & Nestors" | Orange
-Founder Level 3 | "Founder Level 3 Founderpedia Bite-Sized Wisdom - The Founder Virtue" | Maroon
-Founder Level 4 | "Founder Level 4 Founderpedia Bite-Sized Wisdom - The Founder's Tightrope" | Lime
-Founder Level 5 | "Founder Level 5 Founderpedia Bite-Sized Wisdom - Placeholder" | Aqua
-Founder Level 6 | "Founder Level 6 Founderpedia Bite-Sized Wisdom - Placeholder" | Blue
-Founder Level 7 | "Founder Level 7 Founderpedia Bite-Sized Wisdom - Placeholder" | Navy
-Founder Level 8 | "Founder Level 8 Founderpedia Bite-Sized Wisdom - Placeholder" | Silver
-Founder Level 9 | "Founder Level 9 Founderpedia Bite-Sized Wisdom - Placeholder" | Fuchsia
-
-Founder Level 10 | "Founder Level 10 Founderpedia Bite-Sized Wisdom [***Placeholder***]" | Olive
+Founder Level 1 | "Founder vs. Entrepreneur" | Yellow
+Founder Level 2 | "Creators, Farmers & Nestors" | Orange
+Founder Level 3 | "The Founder Virtue" | Maroon
+Founder Level 4 | "The Founder's Tightrope" | Lime
+Founder Level 5 | "Placeholder" | Aqua
+Founder Level 6 | "Placeholder" | Blue
+Founder Level 7 | "Placeholder" | Navy
+Founder Level 8 | "Placeholder" | Silver
+Founder Level 9 | "Placeholder" | Fuchsia
+Founder Level 10 | "Placeholder" | Olive
 
 Notes:
-- Hex values for colours can be referenced [here](http://clrs.cc)
+- Hex values for colours should be referenced from [here](http://clrs.cc)
 - Trophy icon asset pack (with transparent background) can be downloaded from:  
-[Achievement-Icons.zip](https://github.com/NellWatson/Founders-Life--New-Prototype/files/1385377/Achievement-Icons.zip)  
+[Achievement-Icons.zip](https://github.com/NellWatson/Founders-Life--New-Prototype/files/1385377/Achievement-Icons.zip)
+- Lock icon asset pack (with transparent background) can be downloaded from:  
+[lock.zip](https://github.com/NellWatson/Founders-Life--New-Prototype/files/1539261/lock.zip)
 
-Founderpedia Trophy Cabinet
-The Founderpedia achievements - from which you can click through to their wisdom - are stored in a Trophy Cabinet with the following design:
-[tbc, low priority]
+**Founderpedia Dialogue**
+
+Founder Level | Achievement Title | Achievement Dialogue
+------------ | ------------- | -------------
+Founder Level 1 | "Founder vs. Entrepreneur" | [01-Founderpedia-Entry.txt](https://github.com/NellWatson/Founders-Life--New-Prototype/files/1539267/01-Founderpedia-Entry.txt)
+Founder Level 2 | "Creators, Farmers & Nestors" | tbc
+Founder Level 3 | "The Founder Virtue" | tbc
+Founder Level 4 | "The Founder's Tightrope" | tbc
+Founder Level 5 | "Placeholder" | tbc
+Founder Level 6 | "Placeholder" | tbc
+Founder Level 7 | "Placeholder" | tbc
+Founder Level 8 | "Placeholder" | tbc
+Founder Level 9 | "Placeholder" | tbc
+Founder Level 10 | "Placeholder" | tbc
+
+**Founderpedia In-Game Flow**
+
+1. Player levels up XP. 
+![founderpedia 1](https://user-images.githubusercontent.com/7693171/33718238-263b799e-db76-11e7-9083-1743fee09594.png)
+
+2. Alert drops down from top of scene (see classic Xbox 'achievement unlocked' ceremony) and stays on screen for the remainder of the ceremony.
+![founderpedia 2](https://user-images.githubusercontent.com/7693171/33718260-3af75786-db76-11e7-84d0-4df5de2097f6.png)
+
+3a. Once the ceremony is over, Achievement icon appears on HUD.
+![founderpedia 3a](https://user-images.githubusercontent.com/7693171/33718291-52d949ea-db76-11e7-90ff-f4c7535facf3.png)
+
+3b. Achievement icon pulses to attract attention (as per 'classic' Founder Life HUD). 
+![founderpedia 3b](https://user-images.githubusercontent.com/7693171/33718301-59f7d1f6-db76-11e7-8c63-c2030a779931.png)
+
+4. Selecting Achievement icon takes the player to Founderpedia 'trophy cabinet'. (All locked trophies are greyed out, as per map scene). Note: Exit is active, takes the player back to the previous scene.
+![founderpedia 04](https://user-images.githubusercontent.com/7693171/33718315-63ed614e-db76-11e7-9744-1895a106f6d5.png)
+
+5. Selecting Achievement 01 takes player opens Founderpedia dialogue box. Note: Exit is active, takes the player back to the previous scene.
+![founderpedia 05](https://user-images.githubusercontent.com/7693171/33718329-6ae529d2-db76-11e7-8fbd-7b2d0e932ecd.png)
 
 ### Feedback
 Based on their weekly performance, player's receive contextual advice -  - from Nell prior to the beginning of the next week 
