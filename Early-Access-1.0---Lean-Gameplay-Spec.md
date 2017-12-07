@@ -53,10 +53,10 @@ When the game is over, Nell returns to screen to inform the player of what's hap
 
 KPI Status | KPIs | Dialogue
 ------------ | ------------- | -------------
-<1% | #Productivity | Game over, #NAME. Your Startup Productivity has dropped below zero. You survived #DAYS as a founder.”
-<1% | #Savings | Game over, #NAME. You have run out of savings. You survived #DAYS as a founder.”
-<1% | #Energy | Game over, #NAME. Your Energy level has dropped below zero. You survived #DAYS as a founder.”
-<1% | #Mindfulness | Game over, #NAME. Your Mindfulness level has dropped below zero. You survived #DAYS as a founder.”
+<1% | #Productivity | Game over, #NAME. Your Startup Productivity has dropped below zero. You survived #WEEKS and #DAYS as a founder.”
+<1% | #Savings | Game over, #NAME. You have run out of savings. You survived #WEEKS and #DAYS as a founder.”
+<1% | #Energy | Game over, #NAME. Your Energy level has dropped below zero. You survived #WEEKS and #DAYS as a founder.”
+<1% | #Mindfulness | Game over, #NAME. Your Mindfulness level has dropped below zero. You survived #WEEKS and #DAYS as a founder.”
 
 ![game over ceremony](https://user-images.githubusercontent.com/7693171/31584633-4419ea5e-b1c3-11e7-8aee-009ecaa349d7.png)
 
