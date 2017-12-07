@@ -53,10 +53,10 @@ When the game is over, Nell returns to screen to inform the player of what's hap
 
 KPI Status | KPIs | Dialogue
 ------------ | ------------- | -------------
-<1% | #Productivity | Game over, #NAME. Your Startup Productivity has dropped below zero. You survived #WEEKS and #DAYS as a founder.”
-<1% | #Savings | Game over, #NAME. You have run out of savings. You survived #WEEKS and #DAYS as a founder.”
-<1% | #Energy | Game over, #NAME. Your Energy level has dropped below zero. You survived #WEEKS and #DAYS as a founder.”
-<1% | #Mindfulness | Game over, #NAME. Your Mindfulness level has dropped below zero. You survived #WEEKS and #DAYS as a founder.”
+<1% | #Productivity | Game over, #NAME. Your Startup Productivity has dropped below zero. You survived #DAYS as a founder.”
+<1% | #Savings | Game over, #NAME. You have run out of savings. You survived #DAYS as a founder.”
+<1% | #Energy | Game over, #NAME. Your Energy level has dropped below zero. You survived #DAYS as a founder.”
+<1% | #Mindfulness | Game over, #NAME. Your Mindfulness level has dropped below zero. You survived #DAYS as a founder.”
 
 ![game over ceremony](https://user-images.githubusercontent.com/7693171/31584633-4419ea5e-b1c3-11e7-8aee-009ecaa349d7.png)
 
@@ -98,7 +98,7 @@ Mindfulness | % Remaining converted into a rounded number
 Savings | $ Remaining converted into a rounded number
 Days as Founder | Rolling days as founder tally
 Founder Level | Current XP Rating 
-**Founder Points** | Productivity + Energy + Mindfulness + Savings + Days as Founder * Founder Level
+**Founder Points Earned** | Productivity + Energy + Mindfulness + Savings + Days as Founder * Founder Level
 
 Their performance is converted into Founder Points. Founder Points are the 'currency' used to manage the player's XP rating.
 
@@ -156,7 +156,7 @@ KPI Status | KPIs | Dialogue
 If <30% | #Productivity | Being a founder demands vision *and* momentum, you need to start being ruthless with your focus.”
 If <30% | #Energy | “Being a founder is physically tough, you need to proactively manage your energy.”
 If <30% | #Mindfulness | “Being a founder is mentally exhausting, you need to be mindful of your mental well-being.”
-If <30% | #Mindfulness | “Being a founder is financially draining, you need to strike a balance between investing in your dreams and being frugal with your cash reserves.”
+If <30% | #Savings | “Being a founder is financially draining, you need to strike a balance between investing in your dreams and being frugal with your cash reserves.”
 If <30% | #Energy and #Productivity | “Being a founder demands vision *and* momentum, you need to start being ruthless with your focus. But you also need to pro-actively manage your energy.”
 If <30% | #Energy and #Mindfulness | "Being a founder is physically tough and mentally exhausting, you need to proactively manage your energy and be mindful of your mental well-being.”
 If <30% | #Energy and #Savings| “Being a founder is physically tough and financially draining, you need to proactively manage your energy and strike a balance between investing in your dreams and being frugal with your cash reserves.”
