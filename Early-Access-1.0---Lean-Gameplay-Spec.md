@@ -169,16 +169,16 @@ Founder Level 10 | "Placeholder" | tbc
 2. Alert drops down from top of scene (see classic Xbox 'achievement unlocked' ceremony) and stays on screen for the remainder of the ceremony.
 ![founderpedia 2](https://user-images.githubusercontent.com/7693171/33718260-3af75786-db76-11e7-84d0-4df5de2097f6.png)
 
-3a. Once the ceremony is over, Achievement icon appears on HUD.
+3. Once the ceremony is over, Achievement icon appears on HUD.
 ![founderpedia 3a](https://user-images.githubusercontent.com/7693171/33718291-52d949ea-db76-11e7-90ff-f4c7535facf3.png)
 
-3b. Achievement icon pulses to attract attention (as per 'classic' Founder Life HUD). 
+4. Achievement icon pulses to attract attention (as per 'classic' Founder Life HUD). 
 ![founderpedia 3b](https://user-images.githubusercontent.com/7693171/33718301-59f7d1f6-db76-11e7-8c63-c2030a779931.png)
 
-4. Selecting Achievement icon takes the player to Founderpedia 'trophy cabinet'. (All locked trophies are greyed out, as per map scene). Note: Exit is active, takes the player back to the previous scene.
+5. Selecting Achievement icon takes the player to Founderpedia 'trophy cabinet'. (All locked trophies are greyed out, as per map scene). Note: Exit is active, takes the player back to the previous scene.
 ![founderpedia 04](https://user-images.githubusercontent.com/7693171/33718315-63ed614e-db76-11e7-9744-1895a106f6d5.png)
 
-5. Selecting Achievement 01 takes player opens Founderpedia dialogue box. Note: Exit is active, takes the player back to the previous scene.
+6. Selecting Achievement 01 takes player opens Founderpedia dialogue box. Note: Exit is active, takes the player back to the previous scene.
 ![founderpedia 05](https://user-images.githubusercontent.com/7693171/33718329-6ae529d2-db76-11e7-8fbd-7b2d0e932ecd.png)
 
 ### Feedback
