@@ -68,15 +68,12 @@ KPI Status | KPIs | Dialogue
 - In the MVP the player encounters are 28 events (7 per week).
 
 - Each event is randomly selected from any of the four Founder KPI category buckets.
-- In total, there are 10 events per category bucket (40 in total).
-- 5 of which are Major Events (large positive/negative consequence)
-- 5 of which are Minor Events (small positive/negative consequence)
-
-![screen shot 2017-10-16 at 11 48 51](https://user-images.githubusercontent.com/7693171/31600611-2f3c34b6-b268-11e7-9589-e9ea48a9db32.png)
-
+- For the MVP, there are 8 events per category bucket (32 in total).
+- Events are notionally Major or Minor Events. This determines the scale of consequences
 - Each week contains at least one event from each of the four buckets.
 - Two consecutive events cannot be drawn from the same category bucket.
 - When an event has been used in play, it is discarded (i.e. no events are repeated in a single game).
+- Each Chapter ends with a Finale event. The finale event is indepedent of any Event bucket and provides a contextual culmination to the chapter (ie. Find a Mentor).
 
 NOTE: Please refer to the [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1ZQGEFWjuSCgXefhonneAWAiNZtioi-B_C_qm_P_x35w/edit?usp=sharing) for the latest draft of events content.
 
