@@ -1,4 +1,4 @@
-# MVP - Lean Production Spec
+# MVP 'Early Access' - Lean Production Spec
 
 ## _What is Founder Life?_
 Founder Life is a casual sim game about the life of a founder.
