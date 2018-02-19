@@ -1,4 +1,4 @@
-# Early Access 1.0 Lean Gameplay Spec
+MVP 'Early Access' Lean Gameplay Spec
 
 ## Objective
 Survive for 4 weeks of your founder life (note: 52 weeks in full version)
