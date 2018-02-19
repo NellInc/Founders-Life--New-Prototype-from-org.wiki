@@ -1,4 +1,4 @@
-# Early Access 1.0 - Lean Production Spec
+# MVP - Lean Production Spec
 
 ## _What is Founder Life?_
 Founder Life is a casual sim game about the life of a founder.
@@ -77,3 +77,5 @@ Links:
 10. We work hard to understand the _actual_ player experience and use that inform how we move forward.
 11. We build an Early Access iteration path, based on lessons learned.
 12. We build an 'Alpha' production plan based on baselines and design pivots.
+
+# test test test
