@@ -64,8 +64,8 @@ Alpha is for a carefully curated and invited cohort of early adopter players:
 There are three Alpha stages: Inception, Production, and Iteration.
 
 1. Inception
-   1. Sean confirms roadmap
-   1. Sean prepares itch.io publishing
+   1. ~~Sean confirms roadmap~~
+   1. ~~Sean prepares itch.io publishing~~
    2. Dipesh establishes itch.io publishing pipeline
    2. Sean publishes Alpha User Experience Map
    3. Sean publishes Alpha Gameplay Spec
