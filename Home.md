@@ -1,1 +1,15 @@
-Welcome to the Founders-Life--New-Prototype wiki!
+This is the Founder Life development wiki.
+
+## Read Me
+* [Roadmap to Launch](https://github.com/NellWatson/Founders-Life--New-Prototype/wiki/Roadmap-to-Launch). A high-level plan for getting from today to a publicly available, awesome version of _Founder Life_ that entertains, engages and educates!
+
+* [Alpha 1.0 Gameplay Spec](#). The blueprint for Alpha 1.0.
+* [Alpha 1.0 Narrative Brief](#). The narrative brief for Alpha 1.0.
+* [Alpha 1.0 Visual Brief](#). The visual brief for Alpha 1.0.
+* [Alpha 1.0 Audio Brief](#). The audio brief for Alpha 1.0.
+
+## Archive
+* [MVP 1.0 Gameplay Spec](https://github.com/NellWatson/Founders-Life--New-Prototype/wiki/MVP-'Early-Access'---Lean-Gameplay-Spec).
+* [MVP 1.0 Production Spec](https://github.com/NellWatson/Founders-Life--New-Prototype/wiki/MVP-'Early-Access'-Lean-Production-Spec).
+
+
