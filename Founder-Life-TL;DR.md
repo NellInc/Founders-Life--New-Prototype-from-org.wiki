@@ -4,6 +4,7 @@
 It's *Founder Life*. It's like *[Reigns](http://nerial.co.uk/reigns-original/)* x *[Unicorn Startup Simulator](https://toggl.com/startup-simulator/)* remixed by [Nell](https://www.nellwatson.com/about/).
 
 ***Tell me more...***
+
 *Founder Life* is a casual chronological collection of playable vignettes about life as a founder.
 
 Each vignette - chapter - offers the chance to experience the daily struggles of a founder, as they seek to balance work and their life outside of it.
