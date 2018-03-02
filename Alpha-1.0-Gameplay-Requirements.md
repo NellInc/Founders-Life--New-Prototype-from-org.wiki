@@ -1,23 +1,19 @@
 ## Table of Contents
-Alpha: Objective
-Alpha: Scope
-Alpha: Play
-Alpha: Rules
-Alpha: Rewards
-Alpha: Structure
-Alpha: Key Scenes
-Alpha: Components
-Alpha: Versions
+* Alpha: Objective
+* Alpha: Scope
+* Alpha: Play
+* Alpha: Rules
+* Alpha: Rewards
+* Alpha: Structure
+* Alpha: Key Scenes
+* Alpha: Components
+* Alpha: Versions
 
 ##Title
 
 ###Place 1
 
 Hello, this is some text to fill in this, [here](#place-2), is a link to the second place.
-
-###Place 2
-
-Place one has the fun times of linking here, but I can also link back [here](#place-1).
 
 ## Alpha Objective
 
@@ -107,3 +103,7 @@ We are ready to exit Alpha and proceed to the Beta phase when we realise the fol
 [Narrative Brief]()
 [Visual Brief]()
 [Audio Brief]()
+
+###Place 2
+
+Place one has the fun times of linking here, but I can also link back [here](#place-1).
