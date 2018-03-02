@@ -9,11 +9,7 @@
 * Alpha: Components
 * Alpha: Versions
 
-##Title
-
-###Place 1
-
-Hello, this is some text to fill in this, [here](#place-2), is a link to the second place.
+[Purpose](#purpose)
 
 ## Alpha Objective
 
@@ -104,6 +100,9 @@ We are ready to exit Alpha and proceed to the Beta phase when we realise the fol
 [Visual Brief]()
 [Audio Brief]()
 
-###Place 2
-
-Place one has the fun times of linking here, but I can also link back [here](#place-1).
+## Purpose
+The purpose of the LivingSocial API Design Guide is to provide
+standards and best practices that all new LivingSocial APIs (both
+internal and external) should follow. This guide is to help developers
+and architects design and implement consistent and well-documented APIs
+across our enterprise.
