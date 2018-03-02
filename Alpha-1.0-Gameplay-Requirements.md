@@ -10,6 +10,7 @@
 * Alpha: Versions
 
 - [Alpha: Objective](#objectve)
+- [Versions](#versions)
 
 ## Objective
 
@@ -85,7 +86,7 @@ We are ready to exit Alpha and proceed to the Beta phase when we realise the fol
 ## Alpha: Components
 ### *What are the critical components?*
 
-## Alpha: Versions
+## Versions
 ### *What is the iteration path for Alpha?*
 
 ## Alpha: Further Reading
