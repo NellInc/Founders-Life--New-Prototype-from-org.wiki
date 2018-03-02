@@ -9,9 +9,9 @@
 * Alpha: Components
 * Alpha: Versions
 
-[Purpose](#purpose)
+- [Alpha: Objective](#objectve)
 
-## Alpha Objective
+## Objective
 
 ### *What is Alpha?*
 This is the first pass of the full product - effectively MVP with the full product scope, style, substance and structure. 
