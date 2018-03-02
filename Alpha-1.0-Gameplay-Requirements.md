@@ -1,5 +1,5 @@
 ## Table of Contents
-* [Objective](objective)
+* [Objective](#objective)
 * [Scope](#scope)
 * [Play](#play)
 * [Rules](#rules)
@@ -8,7 +8,7 @@
 * [Key Scenes](#key-scenes)
 * [Components](#components)
 * [Versions](#versions)
-* [Furter Reading(#further-reading)
+* [Further Reading](#further-reading)
 
 ## Objective
 
