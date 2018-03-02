@@ -59,6 +59,8 @@ We are ready to exit Alpha and proceed to the Beta phase when we realise the fol
 * Will result in...a Founder Life experience that entertains, engages and educates.
 * We will have confidence to proceed when...7/10 players complete the First Episode, 5/10 players launch the second episode, and 1/10 players complete all ten episodes.
 
+[Back](#table-of-contents)
+
 ## Scope
 
 ### *What are the headline features?*
@@ -91,3 +93,5 @@ We are ready to exit Alpha and proceed to the Beta phase when we realise the fol
 [Narrative Brief]()
 [Visual Brief]()
 [Audio Brief]()
+
+[Back](#table-of-contents)
