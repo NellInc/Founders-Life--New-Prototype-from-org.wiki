@@ -1,16 +1,13 @@
 ## Table of Contents
-* Alpha: Objective
-* Alpha: Scope
-* Alpha: Play
-* Alpha: Rules
-* Alpha: Rewards
-* Alpha: Structure
-* Alpha: Key Scenes
-* Alpha: Components
-* Alpha: Versions
-
-- [Alpha: Objective](#objectve)
-- [Versions](#versions)
+* [Objective](objective)
+* [Scope](#scope)
+* [Play](#play)
+* [Rules](#rules)
+* [Rewards](#rewards)
+* [Structure](#structure)
+* [Key Scenes](#key-scenes)
+* [Components](#components)
+* [Versions](#versions)
 
 ## Objective
 
