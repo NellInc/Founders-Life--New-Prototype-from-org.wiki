@@ -8,6 +8,7 @@
 * [Key Scenes](#key-scenes)
 * [Components](#components)
 * [Versions](#versions)
+* [Furter Reading(#further-reading)
 
 ## Objective
 
@@ -58,49 +59,35 @@ We are ready to exit Alpha and proceed to the Beta phase when we realise the fol
 * Will result in...a Founder Life experience that entertains, engages and educates.
 * We will have confidence to proceed when...7/10 players complete the First Episode, 5/10 players launch the second episode, and 1/10 players complete all ten episodes.
 
-## Alpha:  Scope
+## Scope
 
 ### *What are the headline features?*
 
 ### *What are the critical components?*
 
-## Alpha:  Play
+## Play
 ### *Can you describe core play?*
 
-## Alpha:  Rules
+## Rules
 
 ### *What rules are followed*
 
-## Alpha: Rewards
+## Rewards
 ### *How are players rewarded for their efforts?*
 
-## Alpha: Structure
+## Structure
 ### *How is the product structured?*
 
-## Alpha: Key Scenes
+## Key Scenes
 ### *What are the key scenes?*
 
-## Alpha: Components
+## Components
 ### *What are the critical components?*
 
 ## Versions
 ### *What is the iteration path for Alpha?*
 
-## Alpha: Further Reading
-[Narrative Brief]()
-[Visual Brief]()
-[Audio Brief]()
-
-## Components List
-
 ## Further Reading
 [Narrative Brief]()
 [Visual Brief]()
 [Audio Brief]()
-
-## Purpose
-The purpose of the LivingSocial API Design Guide is to provide
-standards and best practices that all new LivingSocial APIs (both
-internal and external) should follow. This guide is to help developers
-and architects design and implement consistent and well-documented APIs
-across our enterprise.
