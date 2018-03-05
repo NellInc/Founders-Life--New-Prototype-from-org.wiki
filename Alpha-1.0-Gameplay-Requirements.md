@@ -10,11 +10,6 @@
 * [Versions](#versions)
 * [Further Reading](#further-reading)
 
-1. A numbered list
-    1. A nested numbered list
-   2. Which is numbered
-          2. Which is numbered
-
 ## Objective
 
 ### *What is Alpha?*
@@ -244,22 +239,26 @@ Founder Level 1 | "Founder vs. Entrepreneur" | Yellow
 Founder Level 2 | "Creators, Farmers & Nestors" | Orange
 Founder Level 3 | "The Founder Virtue" | Maroon
 Founder Level 4 | "The Founder's Tightrope" | Lime
-Founder Level 5 | "Placeholder" | Aqua
-Founder Level 6 | "Placeholder" | Blue
-Founder Level 7 | "Placeholder" | Navy
-Founder Level 8 | "Placeholder" | Silver
-Founder Level 9 | "Placeholder" | Fuchsia
-Founder Level 10 | "Placeholder" | Olive
+Founder Level 5 | "_tbd_" | Aqua
+Founder Level 6 | "_tbd_" | Blue
+Founder Level 7 | "_tbd_" | Navy
+Founder Level 8 | "_tbd_" | Silver
+Founder Level 9 | "_tbd_" | Fuchsia
+Founder Level 10 | "_tbd_" | Olive
 
 [Back](#table-of-contents)
 
 ## Structure
 ### *How is the product structured?*
+![product structure](https://user-images.githubusercontent.com/7693171/36944382-66193380-1fb4-11e8-9b2c-5ee4f599bcfe.png)
 
 [Back](#table-of-contents)
 
 ## Key Scenes
 ### *What are the key scenes?*
+1. Cover
+2. 
+
 
 ## Components
 ### *What are the critical components?*
