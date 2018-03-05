@@ -114,18 +114,20 @@ Fail Conditions:
 #### Play
 - Each week consists of 7 days.
 - Each day consists of 1 event.
-- Each event poses a question to the player.
-- Each event has 2 answer options: Like or Dislike.
-- Each answer directly affects on of the 4 Founder KPI resources in the game:
--- Productivity
--Savings
--Energy
--Mindfulness.
+   - Each event poses a question to the player.
+   - Each event has 2 answer options: Like or Dislike.
+   - Each answer directly affects on of the 4 Founder KPI resources in the game:
+      - Productivity
+      - Savings
+      - Energy
+      - Mindfulness.
+   - eg. Like = +10 Productivity, +10 Energy, -10 Mindfulness, -$0
+
 - The player begins the episode with the following Founder KPI rating:
--Productivity: 75%
--Savings: $5,000
--Energy: 75%
--Mindfulness 75%.
+   - Productivity: 75%
+   - Savings: $5,000
+   - Energy: 75%
+   - Mindfulness 75%.
 
 #### Game Over Fail Conditions
 - The game is over when any Founder KPI rating drops to 0.
@@ -139,24 +141,24 @@ KPI Status | KPIs | Dialogue
 <1% | #Energy | Game over, #NAME. Your Energy level has dropped below zero. You survived #DAYS as a founder.”
 <1% | #Mindfulness | Game over, #NAME. Your Mindfulness level has dropped below zero. You survived #DAYS as a founder.”
 
-![game over ceremony](https://user-images.githubusercontent.com/7693171/31584633-4419ea5e-b1c3-11e7-8aee-009ecaa349d7.png)
+![game over ceremony](https://user-images.githubusercontent.com/7693171/36968344-bafb3e3a-207b-11e8-8688-0eac5f24bb8f.png)
 
 ### Events
-- Each event belongs to a specific Founder KPI category 'bucket' (e.g. Productivity), the event narrative is themed accordingly. 
+- Each event belongs to a specific Founder KPI category 'bucket' (e.g. Productivity, Mindfulness, etc), the event's narrative is themed accordingly. 
 
 ![screen shot 2017-10-16 at 11 48 21](https://user-images.githubusercontent.com/7693171/31600598-1e1d4116-b268-11e7-8e16-b14d296de43b.png)
 
-- In the MVP the player encounters are 28 events (7 per week).
+- In Alpha the player, there are 336 events (7 events per week x 4 weeks per chapter x 12 chapters).
 
 - Each event is randomly selected from any of the four Founder KPI category buckets.
-- For the MVP, there are 8 events per category bucket (32 in total).
-- Events are notionally Major or Minor Events. This determines the scale of consequences
+- There are 7 events per category per chapter (28 per chapter in total).
+- Events are notionally Major or Minor Events. This determines the scale of consequences.
 - Each week contains at least one event from each of the four buckets.
 - Two consecutive events cannot be drawn from the same category bucket.
 - When an event has been used in play, it is discarded (i.e. no events are repeated in a single game).
-- Each Chapter ends with a Finale event. The finale event is indepedent of any Event bucket and provides a contextual culmination to the chapter (ie. Find a Mentor).
+- Each Chapter ends with a Finale event, providing a contextual culmination to the chapter (ie. Find a Mentor).
 
-NOTE: Please refer to the [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1ZQGEFWjuSCgXefhonneAWAiNZtioi-B_C_qm_P_x35w/edit?usp=sharing) for the latest draft of events content.
+NOTE: Please refer to the [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1ZQGEFWjuSCgXefhonneAWAiNZtioi-B_C_qm_P_x35w/edit?usp=sharing) for the MVP events content.
 
 ### Portioning
 -  A week is complete when the player completes one full week of play without having any of their Founder KPI ratings drop to 0.
@@ -257,7 +259,13 @@ Founder Level 10 | "_tbd_" | Olive
 ## Key Scenes
 ### *What are the key scenes?*
 1. Cover
-2. 
+https://user-images.githubusercontent.com/7693171/36968358-bd84984a-207b-11e8-97a9-581b9f649b8b.png
+
+2. Help
+
+3. Progress
+
+4. Play
 
 
 ## Components
