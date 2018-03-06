@@ -13,21 +13,21 @@
 ## Objective
 
 ### *What is Alpha?*
-This is the first pass of the full product - effectively MVP with the full product scope, style, substance and structure. 
+This is the first pass of the full product - the MVP extended to incorporate the full product scope, style, substance and structure. 
 
 ### *Who is Alpha for?*
-Alpha is for a carefully curated and invited cohort of early adopter players:
+Alpha is for early adopters only:
 
 * Aspirant and early stage entrepreneurs who play games.
 
 ### *What are we trying to prove or learn?*
 With Alpha, we are confronting three critical assumptions:
 
-* The MVP game loop is scalable and engaging.
-* The MVP meta-progression is scalable and engaging
+* The MVP game loop is scalable and engaging (once 'real' narrative content is added).
+* The MVP meta-progression is scalable and engaging  (once 'real' narrative content is added).
 * The 'Recode' narrative content can be recycled/remixed into events, achievements and episodic storyline arcs.
 
-In addition, we are proving the suitability (and additive properties) of the audio-visual style.
+In addition, we are proving the suitability (and additive properties) of the proposed audio-visual style (cf. [Beddy Butler](https://www.nellwatson.com/projects/)).
 
 ### *What is the fidelity of this release?*
 This version incorporates the first production pass of:
@@ -50,7 +50,7 @@ Alpha 1.0 is done - shippable - when we meet the following expectations:
 * Narrative. The narrative design entertains, engages and educates.
 * Progression. The player's Progression feels dramatic and worthwhile.
 * Performance. The player feels like the star of the show - their performance is recognised, celebrated and shared.
-* Production. The established repertoire is contextual, editable, and extendable.
+* Production. The established repertoire is contextual, editable, extendable and manageable.
 
 ### What does winning look like?
 We are ready to exit Alpha and proceed to the Beta phase when we realise the following hypothesis:
@@ -64,18 +64,18 @@ We are ready to exit Alpha and proceed to the Beta phase when we realise the fol
 ## Scope
 
 ### *How much play is there??*
-* There are 12 chapters, unlocked in linear, chronological order.
-   * The only way you can play a chapter is by completing the previous chapter (otherwise it is locked out).
-* Each chapter has its own thematic narrative - eg. 'Meet Your Mentor' - but each chapter is part of a coherent 'founder life' story arc.
+* There are 12 chapters, unlocked in chronological order.
+   * The experience is linear. The only way you can play a chapter is by completing the previous chapter (otherwise it is locked out).
+* Each chapter has its own (light) narrative theme - eg. 'Meet Your Mentor' - but each chapter is part of a coherent 'founder life' story arc.
 * Each chapter consists of 4 weeks.
-* Each week consists of 5 events.
-* In total, there are 240 events (5 events per week x 4 weeks per chapter x 12 chapters)
+* Each week consists of 7 events.
+* In total, there are 336 events (7 events per week x 4 weeks per chapter x 12 chapters)
 
 Notes: 
 * All events are specific to their chapter 
 * Though contextually enhanced/remixed events can be recycled for use in later chapters
 * Events are randomised in their delivery (eg. a chapter 1 event can occur as Chapter01-Week01-Event-01 or Chapter01-Week03-Event04)
-* The only exception is the final event in each chapter which is major event that concludes the chapter's storyline and pushes the narrative arc forward (eg. player accepts seed funding).
+* The only exception is the final event in each chapter which is major event that concludes the chapter's storyline and pushes the narrative arc forward (eg. player finds a mentor).
 
 [Back](#table-of-contents)
 
@@ -256,7 +256,7 @@ Founder Level 10 | "_tbd_" | Olive
 ### *What are the key scenes?*
 **1. Cover**
 
-a. Cover ![Cover](https://user-images.githubusercontent.com/7693171/36968358-bd84984a-207b-11e8-97a9-581b9f649b8b.png)
+a. Cover ![01a cover](https://user-images.githubusercontent.com/7693171/37028581-1f90cc20-214e-11e8-9324-99f41bea2db4.png)
 b. Help ![Help](https://user-images.githubusercontent.com/7693171/37014950-7734be90-211d-11e8-9b22-1034ff50db17.png)
 
 **2. Tutorial**
