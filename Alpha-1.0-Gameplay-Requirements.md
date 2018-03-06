@@ -258,14 +258,18 @@ Founder Level 10 | "_tbd_" | Olive
 
 ## Key Scenes
 ### *What are the key scenes?*
-1. Cover
-https://user-images.githubusercontent.com/7693171/36968358-bd84984a-207b-11e8-97a9-581b9f649b8b.png
+**1. Cover**
+![Cover](https://user-images.githubusercontent.com/7693171/36968358-bd84984a-207b-11e8-97a9-581b9f649b8b.png)
 
-2. Help
+**2. Tutorial**
 
-3. Progress
+**3. Play**
 
-4. Play
+**4. Performance Review**
+
+**5. Game Over**
+
+**6. Achievement Unlocked**
 
 
 ## Components
