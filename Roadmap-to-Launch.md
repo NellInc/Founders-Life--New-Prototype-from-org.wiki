@@ -66,9 +66,9 @@ There are three Alpha stages: Inception, Production, and Iteration.
 1. Inception
    1. ~~Sean confirms roadmap~~
    1. ~~Sean prepares itch.io publishing~~
-   2. Dipesh establishes itch.io publishing pipeline
-   2. Sean publishes Alpha User Experience Map
-   3. Sean publishes Alpha Gameplay Spec
+   2. ~~Dipesh establishes itch.io publishing pipeline~~
+   2. ~~Sean publishes Alpha User Experience Map~~
+   3. ~~Sean publishes Alpha Gameplay Spec~~
    4. Sean publishes Alpha 0.1 Revision Tasks
    5. Sean publishes Alpha Art Brief
    6. Sean publishes Alpha Narrative Brief
@@ -76,6 +76,11 @@ There are three Alpha stages: Inception, Production, and Iteration.
    8. Sean confirms Alpha backlog
 8. Production
    1. Alpha production begins - code, art, narrative, etc
+      1. Narrative: an 'Alpha First Draft' of Chapter 1 is established and tested. Using this as a baseline, design considerations are refined and production constraints are adjusted (eg. amount of chapters, events per chapter, etc).
+      1. Art: Alpha key scenes are visualised. Using this as a baseline, design considerations are refined and production considerations are adjusted (eg. amount of backgrounds, character overheads, achievement design process, etc).
+   1. Building on the baseline learning, asset production begins.
+   1. Art, narrative and audio assets are combined to create internally testable, iterative Alpha versions.
+   1. Alpha 1.0 candidate is refined.
    1. Alpha 1.0 is published via itch.io
 8. Iterations
    1. Alpha 1.x iterations are published, refining the baseline experience.
