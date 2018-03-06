@@ -64,16 +64,12 @@ We are ready to exit Alpha and proceed to the Beta phase when we realise the fol
 ## Scope
 
 ### *How much play is there??*
-* There are 12 chapters, unlocked in chronological order.
+* There are 12 chapters, unlocked in linear, chronological order.
+   * The only way you can play a chapter is by completing the previous chapter (otherwise it is locked out).
 * Each chapter has its own thematic narrative - eg. 'Meet Your Mentor' - but each chapter is part of a coherent 'founder life' story arc.
 * Each chapter consists of 4 weeks.
-* Each week consists of 7 events.
-
-### *How much play is there??*
-* 12 chapters 
-* 4 weeks per chapter
-* 7 events per week
-* 336 events (7 events per week x 4 weeks per chapter x 12 chapters)
+* Each week consists of 5 events.
+* In total, there are 240 events (5 events per week x 4 weeks per chapter x 12 chapters)
 
 Notes: 
 * All events are specific to their chapter 
@@ -298,14 +294,79 @@ c. Achievement Unlocked ![06c achievement unlocked c](https://user-images.github
 ## Components
 ### *What are the critical components?*
 
+**The Stage**
+- The playscape, the environment in which play takes place.
+- This is a fixed camera diorama
+- The stage contains three layers: 
+   - Background, this is the location
+   - Middleground, this is the space characters occupy 
+   - Foreground, a 'supernatural' layer upon which key information is displayed
+![03c the stage components](https://user-images.githubusercontent.com/7693171/37017316-ae3b26c0-2129-11e8-91ae-1e8f757b6a19.png)
+- Locations. Each chapter has a unique location (background), that highlights the player's journey (eg. from bedroom to unicorn).
+
+**The User Interface**
+- The game employs a uniform User Interface throughout play to maximise player convenience and minimise development effort.
+![user interace annotation](https://user-images.githubusercontent.com/7693171/37018104-97032090-212c-11e8-9451-6445a44d1bcf.png)
+
+Key:
+
+UI Note # | Name | Purpose | Icon
+------------ | ------------- | ------------- | -------------
+1 | Days as Founder indicator | Shows a rolling counter of 'days survived as founder', increments by one at the successful conclusion of an event | n/a
+2 | Productivity indicator | Shows the current level of Productivity (startup wellbeing) | ![rocket-50](https://user-images.githubusercontent.com/7693171/31583369-78493d74-b1ab-11e7-8a85-9e5d78c2fd23.png)
+3 | Energy indicator | Shows the current level of Energy (physical wellbeing)  | ![charge_battery-50](https://user-images.githubusercontent.com/7693171/31583371-83197732-b1ab-11e7-8acf-de1be8e1016f.png)
+4 | Mindfulness indicator | Shows the current level of Mindfulness (mental wellbeing) Productivity  | ![meditation_guru-50](https://user-images.githubusercontent.com/7693171/31583373-8cf47162-b1ab-11e7-8c75-c0d350cc5c3c.png)
+5 | Savings indicator | Shows the current level of savings | n/a
+6 | Like / Dislike selectors avatar | Allows the player to respond to events by selecting either: Like or Dislike  | Icon
+7 | Character Action Figure | Action figure of character delivering the current event | n/a
+8 | Character Name | Name of character delivering current event | n/a
+9 | Character Avatar | Avatar of character delivering current event | n/a
+10 | Dialogue box | Dialogue associated with current event | n/a
+
+**The Cast**
+- The characters the player interacts with on the founder journey.
+- Characters have no material influence on play, they simply deliver events.
+- In total, there are 10 characters.
+
+**The Narrative**
+- Narrative. The narrative design entertains, engages and educates.
+- Each chapter has its own thematic narrative - eg. 'Meet Your Mentor' - but each chapter is part of a coherent 'founder life' story arc.
+- Each chapter consists of 4 weeks.
+- Each week consists of 5 events.
+- In total, there are 240 events (5 events per week x 4 weeks per chapter x 12 chapters)
+
 ## Versions
 ### *What is the iteration path for Alpha?*
+
+1. Inception
+   1. ~~Sean confirms roadmap~~
+   1. ~~Sean prepares itch.io publishing~~
+   2. ~~Dipesh establishes itch.io publishing pipeline~~
+   2. ~~Sean publishes Alpha User Experience Map~~
+   3. ~~Sean publishes Alpha Gameplay Spec~~
+   4. Sean publishes Alpha 0.1 Revision Tasks
+   5. Sean publishes Alpha Art Brief
+   6. Sean publishes Alpha Narrative Brief
+   7. Sean confirms Founder Life is live on itch.io
+   8. Sean confirms Alpha backlog
+8. Production
+   1. Alpha production begins - code, art, narrative, etc
+      1. Narrative: an 'Alpha First Draft' of Chapter 1 is established and tested. Using this as a baseline, design considerations are refined and production constraints are adjusted (eg. amount of chapters, events per chapter, etc).
+      1. Art: Alpha key scenes are visualised. Using this as a baseline, design considerations are refined and production considerations are adjusted (eg. amount of backgrounds, character overheads, achievement design process, etc).
+   1. Building on the baseline learning, asset production begins.
+   1. Art, narrative and audio assets are combined to create internally testable, iterative Alpha versions.
+   1. Alpha 1.0 candidate is refined.
+   1. Alpha 1.0 is published via itch.io
+8. Iterations
+   1. Alpha 1.x iterations are published, refining the baseline experience.
+   1. Alpha meets the definition of done.
+   1. Alpha validates its hypothesis.
 
 [Back](#table-of-contents)
 
 ## Further Reading
-[Narrative Brief]()
-[Visual Brief]()
-[Audio Brief]()
+[Narrative Brief](#tbc)
+[Visual Brief](#tbc)
+[Audio Brief](#tbc)
 
 [Back](#table-of-contents)
