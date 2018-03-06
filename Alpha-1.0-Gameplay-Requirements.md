@@ -262,17 +262,38 @@ Founder Level 10 | "_tbd_" | Olive
 
 a. Cover ![Cover](https://user-images.githubusercontent.com/7693171/36968358-bd84984a-207b-11e8-97a9-581b9f649b8b.png)
 b. Help ![Help](https://user-images.githubusercontent.com/7693171/37014950-7734be90-211d-11e8-9b22-1034ff50db17.png)
+
 **2. Tutorial**
 
-a. Tutorial ![Help](https://user-images.githubusercontent.com/7693171/37014950-7734be90-211d-11e8-9b22-1034ff50db17.png)
+a. Tutorial ![Help](https://user-images.githubusercontent.com/7693171/37014901-238554f8-211d-11e8-979a-e6ebfe39f15e.png)
+
+b. Roadmap ![Roadmap](https://user-images.githubusercontent.com/7693171/37014904-270df90e-211d-11e8-8991-b5cbc05e2f58.png)
+
 **3. Play**
+
+a. Play ![Play](https://user-images.githubusercontent.com/7693171/37014925-4e7fdfb6-211d-11e8-96d2-36a111eba003.png)
+
+b. End of Week ceremony ![End of Week ceremony](https://user-images.githubusercontent.com/7693171/37014926-4eb531ca-211d-11e8-9a32-93f1d771414b.png)
 
 **4. Performance Review**
 
+a. Performance Review ![04a performance review a](https://user-images.githubusercontent.com/7693171/37014927-4ee81b8a-211d-11e8-9951-6dbd66113d85.png)
+
+b. Performance Review ![04b performance review b](https://user-images.githubusercontent.com/7693171/37014928-4f1bb198-211d-11e8-8fc5-143cf8fd23e9.png)
+
+c. Performance Review ![04c performance review c](https://user-images.githubusercontent.com/7693171/37014929-4f4f25a0-211d-11e8-9a4e-9245e286fadb.png)
+
 **5. Game Over**
+
+a. Game Over ![05a game over](https://user-images.githubusercontent.com/7693171/37014930-4f858c80-211d-11e8-81f8-fd0b59c0f50e.png)
 
 **6. Achievement Unlocked**
 
+a. Achievement Unlocked ![06a achievement unlocked a](https://user-images.githubusercontent.com/7693171/37014931-4fbfe704-211d-11e8-80af-8414e1b0d5ee.png)
+
+b. Achievement Unlocked ![06b achievement unlocked b](https://user-images.githubusercontent.com/7693171/37014933-4ff9b0b0-211d-11e8-81a4-15093e4ee2ae.png)
+
+c. Achievement Unlocked ![06c achievement unlocked c](https://user-images.githubusercontent.com/7693171/37014934-5052eba8-211d-11e8-95b9-81a687bf8b50.png)
 
 ## Components
 ### *What are the critical components?*
