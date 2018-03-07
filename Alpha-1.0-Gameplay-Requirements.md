@@ -75,7 +75,7 @@ Notes:
 * All events are specific to their chapter 
 * Though contextually enhanced/remixed events can be recycled for use in later chapters
 * Events are randomised in their delivery (eg. a chapter 1 event can occur as Chapter01-Week01-Event-01 or Chapter01-Week03-Event04)
-* The only exception is the final event in each chapter which is major event that concludes the chapter's storyline and pushes the narrative arc forward (eg. player finds a mentor).
+* The only exception is the final event in each chapter - this is the stage-managed 'finale' event that concludes the chapter's storyline and pushes the narrative arc forward (eg. player finds a mentor).
 
 [Back](#table-of-contents)
 
@@ -112,7 +112,7 @@ Fail Conditions:
 - Each day consists of 1 event.
    - Each event poses a question to the player.
    - Each event has 2 answer options: Like or Dislike.
-   - Each answer directly affects on of the 4 Founder KPI resources in the game:
+   - Each answer directly affects one of the 4 Founder KPI resources in the game:
       - Productivity
       - Savings
       - Energy
@@ -306,7 +306,7 @@ c. Achievement Unlocked ![06c achievement unlocked c](https://user-images.github
 
 **The User Interface**
 - The game employs a uniform User Interface throughout play to maximise player convenience and minimise development effort.
-![user interace annotation](https://user-images.githubusercontent.com/7693171/37018104-97032090-212c-11e8-9451-6445a44d1bcf.png)
+![user interface annotation](https://user-images.githubusercontent.com/7693171/37018104-97032090-212c-11e8-9451-6445a44d1bcf.png)
 
 Key:
 
