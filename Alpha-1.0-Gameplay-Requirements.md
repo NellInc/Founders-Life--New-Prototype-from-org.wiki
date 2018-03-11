@@ -332,8 +332,8 @@ UI Note # | Name | Purpose | Icon
 - Narrative. The narrative design entertains, engages and educates.
 - Each chapter has its own thematic narrative - eg. 'Meet Your Mentor' - but each chapter is part of a coherent 'founder life' story arc.
 - Each chapter consists of 4 weeks.
-- Each week consists of 5 events.
-- In total, there are 240 events (5 events per week x 4 weeks per chapter x 12 chapters)
+- Each week consists of 7 events.
+- In total, there are 336 events (7 events per week x 4 weeks per chapter x 12 chapters)
 
 ## Versions
 ### *What is the iteration path for Alpha?*
