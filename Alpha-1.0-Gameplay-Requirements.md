@@ -292,6 +292,11 @@ b. Achievement Unlocked ![06b achievement unlocked b](https://user-images.github
 c. Achievement Unlocked ![06c achievement unlocked c](https://user-images.githubusercontent.com/7693171/37014934-5052eba8-211d-11e8-95b9-81a687bf8b50.png)
 
 ## Components
+
+![founder life components list](https://user-images.githubusercontent.com/7693171/37250942-9e1cdff4-2520-11e8-9904-c0eefa25fd96.png)
+
+Note: A3 PDF version can be downloaded from [here](https://github.com/NellWatson/Founders-Life--New-Prototype/files/1800126/Founder.Life.Components.List.pdf).
+
 ### *What are the critical components?*
 
 **The Stage**
