@@ -7,8 +7,8 @@ This is the roadmap to a live, launched Founder Life:
 
 Phase | Start->End | Focus | Outcome | Status
 ------------ | ------------- | ------------- | ------------- | -------------
-**MVP** | 2017 -> Feb '18 | Proving core experience in minimal, viable form | Experience is good enough to share with selected players in rough cut format | :white_check_mark: In Progress
-**Alpha** | Feb '18 -> Jun '18 |  Proving the first full pass of product (scope, style, substance and structure)  | Product is _demonstrating_ tiny traction with its players | :checkered_flag: In Preparation
+**MVP** | 2017 -> Feb '18 | Proving core experience in minimal, viable form | Experience is good enough to share with selected players in rough cut format | :white_check_mark: Done
+**Alpha** | Feb '18 -> Jun '18 |  Proving the first full pass of product (scope, style, substance and structure)  | Product is _demonstrating_ tiny traction with its players | :checkered_flag: Doing
 **Beta** | Jun '18 -> Aug '18 |  Proving the second full pass of the product - a refined version that has been edited and embellished | Product is _proving_ it entertains, enagages and educates players | :zzz: Unlocked by Successful Alpha 
 **Live** | Aug '18 -> Oct '18 |  This is the final pass of the whole product - good enough to exit early access and be considered 'done'. | Founder Life is live, finished, and available to the general public | :zzz: Unlocked by Successful Beta
 
