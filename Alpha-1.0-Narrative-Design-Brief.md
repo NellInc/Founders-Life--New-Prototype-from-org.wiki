@@ -52,7 +52,7 @@ Startup Lessons - Inspiration for the MVP placeholder events:
 
 ## Narrative Design Requirements
 What we need for Alpha:
-* High level story arc for Founder Life
+* A High-level story arc for Founder Life
 * 336 events (7 events per week x 4 weeks per chapter x 12 chapters)
 * *tbc* cast of supporting characters
 * 12 (lightly) themed chapters/episodes, each part of a consistent story arc.
@@ -60,7 +60,7 @@ What we need for Alpha:
 * 10 Founderpedia entry achievements (inspired by Nell's book - https://www.nellwatson.com/book/ ?)
 * 14 unique, contextually-relevant pieces of performance feedback
 * Tutorial copy
-* Marketing copy for itch.io store page
+* Marketing copy for the itch.io store page
 
 Basically, everything in red in the components list:
 
@@ -73,12 +73,12 @@ I like to work in small, purposeful iterations. I'm concerned that the scope is 
 
 1. Grok where Founder Life is at and where it's going.
 2. Sketch Story Arc (Key Narrative Themes, Beats, Locations, Characters and Episodic Progression).
-3. Publish first draft of Chapter 1 (events only)
+3. Publish the first draft of Chapter 1 (events only)
 4. Propose workflow and production pipeline revisions based on lessons learned.
-5. Publish second draft of Chapter 1 (events only), benchmarking  production pipeline and turnaround times
+5. Publish the second draft of Chapter 1 (events only), benchmarking  production pipeline and turnaround times
 6. Make scope recommendations based on lessons learned.
 7. Confirm revised scope with Sean and Nell.
-8. Publish alpha pass of content (events, locations, characters, founderpedia entries, performance feedback).
+8. Publish alpha pass of content (events, locations, characters, Founderpedia entries, performance feedback).
 
 ## Workflow
 Typically, the project is co-ordinated via Issues and Project Boards directly inside Github but I can be flexible to your needs.
