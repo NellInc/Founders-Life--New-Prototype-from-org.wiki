@@ -31,7 +31,7 @@ Alpha builds on the solid foundations established in the 'Early Access' MVP and 
 
 ### Research Me:
 1. [Reigns](http://nerial.co.uk/reigns-original/) - The game that inspired the core game mechanics
-2. [Unicorn Startup Simulator](https://toggl.com/startup-simulator/) - Too flippant in tone but influential due to its casual mechanics and 'snack-sized' play. (also: SU event list can be found here: https://toggl.com/startup-simulator/cards.import.js)
+2. [Unicorn Startup Simulator](https://toggl.com/startup-simulator/) - Too flippant in tone but influential due to its casual mechanics and 'snack-sized' play. (also: SU event list can be found [here](https://toggl.com/startup-simulator/cards.import.js).
 3. [Work, Sleep, Family, Fitness, or Friends: Pick 3](https://www.inc.com/jessica-stillman/work-sleep-family-fitness-or-friends-pick-3.html) - This is the article that inspired the core loop
 4. [Radical Focus: Achieving Your Most Important Goals with Objectives and Key Results](https://www.amazon.com/Radical-Focus-Achieving-Important-Objectives-ebook/dp/B01BFKJA0Y) by Christina Wodtke - An interesting example of weaving learning (about a dry subject) into light fiction. 
 
