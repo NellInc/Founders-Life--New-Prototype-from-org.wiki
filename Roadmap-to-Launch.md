@@ -8,7 +8,7 @@ This is the roadmap to a live, launched Founder Life:
 Phase | Start->End | Focus | Outcome | Status
 ------------ | ------------- | ------------- | ------------- | -------------
 **MVP** | 2017 -> Feb '18 | Proving core experience in minimal, viable form | Experience is good enough to share with selected players in rough cut format | :white_check_mark: Done
-**Alpha** | Feb '18 -> Jun '18 |  Proving the first full pass of product (scope, style, substance and structure)  | Product is _demonstrating_ tiny traction with its players | :checkered_flag: Doing
+**Alpha** | Feb '18 -> Jun '18 |  Proving the first full pass of product (scope, style, substance and structure)  | Product is _demonstrating_ tiny traction with its players | :warning: Doing
 **Beta** | Jun '18 -> Aug '18 |  Proving the second full pass of the product - a refined version that has been edited and embellished | Product is _proving_ it entertains, enagages and educates players | :zzz: Unlocked by Successful Alpha 
 **Live** | Aug '18 -> Oct '18 |  This is the final pass of the whole product - good enough to exit early access and be considered 'done'. | Founder Life is live, finished, and available to the general public | :zzz: Unlocked by Successful Beta
 
@@ -69,10 +69,10 @@ There are three Alpha stages: Inception, Production, and Iteration.
    2. ~~Dipesh establishes itch.io publishing pipeline~~
    2. ~~Sean publishes Alpha User Experience Map~~
    3. ~~Sean publishes Alpha Gameplay Spec~~
-   4. Sean publishes Alpha 0.1 Revision Tasks
-   5. Sean publishes Alpha Art Brief
-   6. Sean publishes Alpha Narrative Brief
-   7. Sean confirms Founder Life is live on itch.io
+   4. ~~Sean publishes Alpha 0.1 Revision Tasks~~
+   5. Sean publishes Visual Design Brief
+   6. ~~Sean publishes Alpha Narrative Design Brief~~
+   7. ~~Sean confirms Founder Life is live on itch.io~~
    8. Sean confirms Alpha backlog
 8. Production
    1. Alpha production begins - code, art, narrative, etc
@@ -107,22 +107,31 @@ Please note that the time box is used as a forcing function, progress will be dr
 * Producer: Sean
 * Programmer: Dipesh
 * Artist: _Livio (tbc)_
-* Narrative: _Cara (tbc)_
+* Narrative: Cara
 
 ## Product (What)
 
 ***What is the elevator pitch?***
 
-_tbc_ 
+*Founder Life* is *[Reigns](http://nerial.co.uk/reigns-original/)* meets *[Unicorn Startup Simulator](https://toggl.com/startup-simulator/)* remixed by [Nell](https://www.nellwatson.com/about/).
 
 ***What is the description?***
 
-_tbc_
+*Founder Life* is a casual chronological collection of playable vignettes about life as a founder.
+
+Each vignette - chapter - offers the chance to experience the daily struggles of a founder, as they seek to balance work and their life outside of it.
+
+You'll laugh, you'll cry, your startup may die. *Founder Life* is a playful way to learn about and practice entrepreneurship.
 
 ***What are the headline features?***
 
-* 10 Playable Chapters as you journey from wantrepreneur to experienced entrepreneur.
-* 10 Founderpedia Achievements - gotta collect 'em all!
+* Simple, one-button gameplay.
+* Tough entrepreneurial choices, based on real-life events.
+* Randomised events, no two games are ever the same.
+* Emergent narrative told through the player's choices and their consequences.
+* 12 snack-sized chapters, each themed around a different stage of a founder's entrepreneurial journey.
+* An unlockable Founderpedia, a treasure trove of hard-earned advice from serial founder, Nell Watson.
+* A Hall of Fame to honour those who lived the *Founder Life* and survived to tell the tale!
 
 ***Where can I find the game?***
 
