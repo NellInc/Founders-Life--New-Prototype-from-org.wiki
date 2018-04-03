@@ -31,7 +31,7 @@ Alpha builds on the solid foundations established in the 'Early Access' MVP and 
 
 ### Research Me:
 1. [Reigns](http://nerial.co.uk/reigns-original/) - The game that inspired the core game mechanics
-2. [Unicorn Startup Simulator](https://toggl.com/startup-simulator/) - Too flippant in tone but influential due to its casual mechanics and 'snack-sized' play. (also: SU event list can be found [here](https://toggl.com/startup-simulator/cards.import.js).
+2. [Unicorn Startup Simulator](https://toggl.com/startup-simulator/) - Too flippant in tone but influential due to its casual mechanics and 'snack-sized' play. (also: SU event list can be found [here](https://toggl.com/startup-simulator/cards.import.js).)
 3. [Work, Sleep, Family, Fitness, or Friends: Pick 3](https://www.inc.com/jessica-stillman/work-sleep-family-fitness-or-friends-pick-3.html) - This is the article that inspired the core loop
 4. [Radical Focus: Achieving Your Most Important Goals with Objectives and Key Results](https://www.amazon.com/Radical-Focus-Achieving-Important-Objectives-ebook/dp/B01BFKJA0Y) by Christina Wodtke - An interesting example of weaving learning (about a dry subject) into light fiction. 
 
@@ -40,15 +40,15 @@ Alpha builds on the solid foundations established in the 'Early Access' MVP and 
 
 ### Review Me
 Startup Lessons - Inspiration for the MVP placeholder events:
-[http://blog.samaltman.com/startup-advice-briefly](http://blog.samaltman.com/startup-advice-briefly)
-[http://playbook.samaltman.com](http://playbook.samaltman.com)
-[https://blog.ycombinator.com/later-stage-advice-for-startups/](https://blog.ycombinator.com/later-stage-advice-for-startups/)
-[http://fundersandfounders.com/startup-mistakes/](http://fundersandfounders.com/startup-mistakes/)
-[http://fundersandfounders.com/how-to-start-a-startup/](http://fundersandfounders.com/how-to-start-a-startup/)
-[https://www.linkedin.com/pulse/best-startup-advice-youll-ever-receive-ryan-hoover](https://www.linkedin.com/pulse/best-startup-advice-youll-ever-receive-ryan-hoover)
-[https://bothsidesofthetable.com/startup-advice-1272d797eb07](https://bothsidesofthetable.com/startup-advice-1272d797eb07)
-[https://www.themuse.com/advice/10-startup-founders-tell-us-the-best-advice-ive-ever-received](https://www.themuse.com/advice/10-startup-founders-tell-us-the-best-advice-ive-ever-received)
-[https://medium.com/startup-grind](https://medium.com/startup-grind)
+- [http://blog.samaltman.com/startup-advice-briefly](http://blog.samaltman.com/startup-advice-briefly)
+- [http://playbook.samaltman.com](http://playbook.samaltman.com)
+- [https://blog.ycombinator.com/later-stage-advice-for-startups/](https://blog.ycombinator.com/later-stage-advice-for-startups/)
+- [http://fundersandfounders.com/startup-mistakes/](http://fundersandfounders.com/startup-mistakes/)
+- [http://fundersandfounders.com/how-to-start-a-startup/](http://fundersandfounders.com/how-to-start-a-startup/)
+- [https://www.linkedin.com/pulse/best-startup-advice-youll-ever-receive-ryan-hoover](https://www.linkedin.com/pulse/best-startup-advice-youll-ever-receive-ryan-hoover)
+- [https://bothsidesofthetable.com/startup-advice-1272d797eb07](https://bothsidesofthetable.com/startup-advice-1272d797eb07)
+- [https://www.themuse.com/advice/10-startup-founders-tell-us-the-best-advice-ive-ever-received](https://www.themuse.com/advice/10-startup-founders-tell-us-the-best-advice-ive-ever-received)
+- [https://medium.com/startup-grind](https://medium.com/startup-grind)
 
 ## Narrative Design Requirements
 What we need for Alpha:
