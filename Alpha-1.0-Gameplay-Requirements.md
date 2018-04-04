@@ -370,8 +370,8 @@ UI Note # | Name | Purpose | Icon
 [Back](#table-of-contents)
 
 ## Further Reading
-[Narrative Brief](https://github.com/NellWatson/Founders-Life--New-Prototype/wiki/Alpha-1.0-Narrative-Design-Brief)
-[Visual Brief](#tbc)
-[Audio Brief](#tbc)
+- [Narrative Brief](https://github.com/NellWatson/Founders-Life--New-Prototype/wiki/Alpha-1.0-Narrative-Design-Brief)
+- [Visual Brief](#tbc)
+- [Audio Brief](#tbc)
 
 [Back](#table-of-contents)
