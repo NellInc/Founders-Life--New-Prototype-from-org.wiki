@@ -52,7 +52,7 @@ Alpha 1.0 is done - shippable - when we meet the following expectations:
 * Performance. The player feels like the star of the show - their performance is recognised, celebrated and shared.
 * Production. The established repertoire is contextual, editable, extendable and manageable.
 
-### What does winning look like?
+### *What does winning look like?*
 We are ready to exit Alpha and proceed to the Beta phase when we realise the following hypothesis:
 
 * We believe that...a production pass of narrative design
