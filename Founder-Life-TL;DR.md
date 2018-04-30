@@ -26,9 +26,10 @@ Via [itch.io](https://founder-life.itch.io/founder-life)
 
 ***What is the release date?***
 End of October. We're working our way through a considered development plan right now:
-* Now - Alpha (Feb '18 -> Jun '18)
-* Next - Beta (Jun '18 -> Aug '18)
-* Then - Live (Aug '18 -> Oct '18)
+* Now - Alpha 1.0 (Feb '18 -> May '18)
+* Now - Alpha 1.0 (Jun '18 -> Aug '18)
+* Next - Beta (Aug '18 -> Nov '18)
+* Then - Live (Dec '18)
 
 [Tell me more](https://github.com/NellWatson/Founders-Life--New-Prototype/wiki/Roadmap-to-Launch/).
 
