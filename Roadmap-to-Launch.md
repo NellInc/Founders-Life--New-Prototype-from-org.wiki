@@ -3,7 +3,7 @@
 ## Project Roadmap
 This is the roadmap to a live, launched Founder Life:
 
-![founder life launch roadmap](https://user-images.githubusercontent.com/7693171/36368544-33282316-1571-11e8-9ac4-1be9086b0fc5.png)
+![founder life launch roadmap](https://user-images.githubusercontent.com/7693171/39427532-1a17e860-4c95-11e8-9984-01a2e0d139bb.png)
 
 Phase | Start->End | Status
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------
