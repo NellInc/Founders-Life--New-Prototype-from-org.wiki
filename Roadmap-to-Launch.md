@@ -5,13 +5,13 @@ This is the roadmap to a live, launched Founder Life:
 
 ![founder life launch roadmap](https://user-images.githubusercontent.com/7693171/36368544-33282316-1571-11e8-9ac4-1be9086b0fc5.png)
 
-Phase | Start->End | Focus | Not Doing | Outcome | Status
+Phase | Start->End | Status
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------
-**MVP** | 2017 -> 28-Feb18 | Proving core experience in minimal, viable form | Production-grade content | Experience is good enough to share with selected players in rough cut format | :white_check_mark: Done
-**Alpha 1.0** | 01-Mar-18 -> 01-Jun-18 |  Proving the first full pass of product (scope, style, substance and structure)  | Audio-visual pass |  Product is _demonstrating_ tiny traction with its players | :warning: Doing
-**Alpha 2.0** | 04-Jun-18 -> 27-Jul-18 |  Proving the second full pass of the product: a production-grade audio-visual pass has been incorporated; and a refined version that has been edited and embellished | Zero bug regression | Product is _proving_ it entertains, engages and educates players | :zzz: Unlocked by Successful Alpha 
-**Beta** | 30-Jul-18 -> 28-Sep-18 |  Proving the second full pass of the product: a production-grade audio-visual pass has been incorporated; and a refined version that has been edited and embellished | Zero bug regression | Product is _proving_ it entertains, engages and educates players | :zzz: Unlocked by Successful Alpha 
-**Live** | 01-Oct-18 -> 26-Oct-18 |  This is the final pass of the whole product - good enough to exit early access and be considered 'done'. | | Founder Life is live, finished, and available to the general public | :zzz: Unlocked by Successful Beta
+**MVP** | 2017 -> 28-Feb18 | :white_check_mark: Done
+**Alpha 1.0** | 01-Mar-18 -> 01-Jun-18 |  :warning: Doing
+**Alpha 2.0** | 04-Jun-18 -> 27-Jul-18 |  :zzz: Unlocked by Successful Alpha  1.0
+**Beta** | 30-Jul-18 -> 28-Sep-18 |  :zzz: Unlocked by Successful Alpha 2.0
+**Live** | 01-Oct-18 -> 26-Oct-18 |  :zzz: Unlocked by Successful Beta 1.0
 
 **MVP** 
    * Start/End: 2017 -> 28-Feb18 
