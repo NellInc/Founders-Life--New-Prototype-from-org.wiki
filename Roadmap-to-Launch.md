@@ -14,11 +14,12 @@ Phase | Start->End | Focus | Not Doing | Outcome | Status
 **Live** | 01-Oct-18 -> 26-Oct-18 |  This is the final pass of the whole product - good enough to exit early access and be considered 'done'. | | Founder Life is live, finished, and available to the general public | :zzz: Unlocked by Successful Beta
 
 ### MVP 
--- Start/End: 2017 -> 28-Feb18 
--- Doing: Proving core experience in minimal, viable form 
--- Not Doing: Production-grade content 
--- Outcome: Experience is good enough to share with selected players in rough cut format 
--- Status: :white_check_mark: Done
+Start/End: 2017 -> 28-Feb18 
+1. Inception
+   * Doing: Proving core experience in minimal, viable form 
+   * Not Doing: Production-grade content 
+   * Outcome: Experience is good enough to share with selected players in a rough cut format 
+   * Status: :white_check_mark: Done
 
 
 ## Alpha Phase Inception
