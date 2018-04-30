@@ -21,11 +21,32 @@ Phase | Start->End | Focus | Not Doing | Outcome | Status
    * Status: :white_check_mark: Done
 
 **Alpha 1.0**
-   * Start/End: words 
-   * Doing: words
-   * Not Doing: words 
-   * Outcome: words 
-   * Status: words
+   * Start/End: 01-Mar-18 -> 01-Jun-18 
+   * Doing: Proving the first full pass of product (scope, style, substance and structure)  
+   * Not Doing: Audio-visual pass  
+   * Outcome: Narrative design is proven 
+   * Status:  :warning: Doing
+
+**Alpha 2.0**
+   * Start/End: 04-Jun-18 -> 27-Jul-18  
+   * Doing: Proving the second - full audio-visual - pass of the product 
+   * Not Doing: Postproduction editing and refinement  
+   * Outcome: Audio-visual design is proven 
+   * Status:  :zzz: Unlocked by Successful Alpha 1.0
+
+**Beta 1.0**
+   * Start/End: 30-Jul-18 -> 28-Sep-18  
+   * Doing: Proving a third - refined, edited and embellished - content pass of the product 
+   * Not Doing: Zero bug regression 
+   * Outcome: Product is content complete 
+   * Status:   :zzz: Unlocked by Successful Alpha 2.0
+
+**Live 1.0**
+   * Start/End: 01-Oct-18 -> 26-Oct-18  
+   * Doing: This is the final pass of the whole product - good enough to exit early access and be considered 'done'. 
+   * Not Doing: Refining narrative, gameplay or audio-visual content (product is content locked) 
+   * Outcome: Product is code complete and live (zero bugs) 
+   * Status:   :zzz: Unlocked by Successful Beta 1.0
 
 ## Alpha Phase Inception
 
