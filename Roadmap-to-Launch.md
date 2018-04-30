@@ -19,6 +19,7 @@ Phase | Start->End | Focus | Not Doing | Outcome | Status
    * Not Doing: Production-grade content 
    * Outcome: Experience is good enough to share with selected players in a rough cut format 
    * Status: :white_check_mark: Done
+
 **Alpha 1.0**
    * Start/End: words 
    * Doing: words
