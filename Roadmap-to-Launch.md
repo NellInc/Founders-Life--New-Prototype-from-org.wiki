@@ -13,6 +13,14 @@ Phase | Start->End | Focus | Not Doing | Outcome | Status
 **Beta** | 30-Jul-18 -> 28-Sep-18 |  Proving the second full pass of the product: a production-grade audio-visual pass has been incorporated; and a refined version that has been edited and embellished | Zero bug regression | Product is _proving_ it entertains, engages and educates players | :zzz: Unlocked by Successful Alpha 
 **Live** | 01-Oct-18 -> 26-Oct-18 |  This is the final pass of the whole product - good enough to exit early access and be considered 'done'. | | Founder Life is live, finished, and available to the general public | :zzz: Unlocked by Successful Beta
 
+### MVP 
+-- Start/End: 2017 -> 28-Feb18 
+-- Doing: Proving core experience in minimal, viable form 
+-- Not Doing: Production-grade content 
+-- Outcome: Experience is good enough to share with selected players in rough cut format 
+-- Status: :white_check_mark: Done
+
+
 ## Alpha Phase Inception
 
 ### Mission (Why)
