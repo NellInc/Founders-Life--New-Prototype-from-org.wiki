@@ -9,7 +9,7 @@
     "condition": [
         ["eileen:affection", 10, "greater"],
         ["turn_no", 1, "greater"],
-        ["productivity", 10, "less"]
+        ["productivity", 10, "lesser"]
     ],
     "description": {
         "en": "Yada yada"
@@ -30,4 +30,20 @@
 * `id`: A unique id identifying the event.
 * `category`: Category of the event. Can be anything but should ideally be one of the pre defined catergoies in game.
 * `character`: Character who will be delivering this event. This should be an unique id associated with the character.
-* `condition`: It's a list containing lists.
+* `condition`: It's a list containing lists in the form [name, value, preset]. Preset can be either “greater”, “lesser”, “equal”, “greater_equal”, “lesser_equal”. Only in case of affection, name should be of form, character_id:affection
+* `description`: Description of the event to be shown to user. Can take multiple entries in the form `"language_code": "descriprion"`
+* `yes_action`: Variables to be changed when player selects the yes choice.
+* `no_action`: Variables to be changed when player selects the no choice.
+
+## Structure of the folder
+
+All events should be placed under folder `data/` and events should be segrerated chapter wise. So all events for chapter_01 will go under the folder `chapter_01/` and so on.
+Every chapter folder should contain an `index.json` file which is used for tracking which files to load.
+
+```
+[
+    ["event_01", 1]
+]
+```
+
+The entries in the index file areof the form, `["file_name", version]`. The version will mostly be useful when we release the game and need to tweak an event. So instead of rechecking every event, we will just check if version code is changed and load only that event file.
