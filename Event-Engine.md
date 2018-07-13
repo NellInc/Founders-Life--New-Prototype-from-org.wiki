@@ -12,7 +12,7 @@
         ["productivity", 10, "lesser"]
     ],
     "description": {
-        "en": "Yada yada"
+        "en": ["Yada yada"]
     },
     "yes_action": {
         "productivity": 1,
@@ -31,7 +31,7 @@
 * `category`: Category of the event. Can be anything but should ideally be one of the pre defined catergoies in game.
 * `character`: Character who will be delivering this event. This should be an unique id associated with the character.
 * `condition`: It's a list containing lists in the form [name, value, preset]. Preset can be either “greater”, “lesser”, “equal”, “greater_equal”, “lesser_equal”. Only in case of affection, name should be of form, character_id:affection
-* `description`: Description of the event to be shown to user. Can take multiple entries in the form `"language_code": "descriprion"`
+* `description`: Description of the event to be shown to the user. Can take multiple entries in the form `"language_code": ["description line #1", "description line #2"]`
 * `yes_action`: Variables to be changed when player selects the yes choice.
 * `no_action`: Variables to be changed when player selects the no choice.
 
