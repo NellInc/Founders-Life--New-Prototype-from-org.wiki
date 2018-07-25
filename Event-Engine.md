@@ -23,17 +23,19 @@
         "productivity": 1,
         "energy": 1,
         "affection": 1
-    }
+    },
+    "play_on": 1
 }
 ```
 
 * `id`: A unique id identifying the event.
 * `category`: Category of the event. Can be anything but should ideally be one of the pre defined catergoies in game.
 * `character`: Character who will be delivering this event. This should be an unique id associated with the character.
-* `condition`: It's a list containing lists in the form [name, value, preset]. Preset can be either “greater”, “lesser”, “equal”, “greater_equal”, “lesser_equal”. Only in case of affection, name should be of form, character_id:affection
+* `condition`: It's a list containing lists in the form [name, value, preset]. Preset can be either “greater”, “lesser”, “equal”, “greater_equal”, “lesser_equal”. Only in case of affection, name should be of form, character_id:affection. If no condition are there, this can be set to `[]`.
 * `description`: Description of the event to be shown to the user. Can take multiple entries in the form `"language_code": ["description line #1", "description line #2"]`
 * `yes_action`: Variables to be changed when player selects the yes choice.
 * `no_action`: Variables to be changed when player selects the no choice.
+* `play_on`: Optional. When given a number greater than zero, the event will be played on the given turn.
 
 ## Structure of the folder
 
