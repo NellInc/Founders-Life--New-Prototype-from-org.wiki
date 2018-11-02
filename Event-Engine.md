@@ -32,7 +32,7 @@
     },
     "no_description": {
         "en": ["No Choice Description"]
-    }
+    },
     "play_on": 1
 }
 ```
