@@ -9,7 +9,8 @@
     "condition": [
         ["eileen:affection", 10, "greater"],
         ["turn_no", 1, "greater"],
-        ["productivity", 10, "lesser"]
+        ["productivity", 10, "lesser"],
+        ["ch_01:chapter", "chapter_01_00", "chose:any"]
     ],
     "description": {
         "en": ["Yada yada"]
@@ -24,6 +25,14 @@
         "energy": 1,
         "affection": 1
     },
+    "yes_caption": "Yes",
+    "no_caption": "No",
+    "yes_description": {
+        "en": ["Yes Choice Description"]
+    },
+    "no_description": {
+        "en": ["No Choice Description"]
+    }
     "play_on": 1
 }
 ```
