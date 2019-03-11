@@ -43,7 +43,9 @@
 * `condition`: It's a list containing lists in the form [name, value, preset]. Preset can be either “greater”, “lesser”, “equal”, “greater_equal”, “lesser_equal”. Only in case of affection, name should be of form, character_id:affection. If no condition are there, this can be set to `[]`.
 * `description`: Description of the event to be shown to the user. Can take multiple entries in the form `"language_code": ["description line #1", "description line #2"]`
 * `yes_action`: Variables to be changed when player selects the yes choice.
-* `no_action`: Variables to be changed when player selects the no choice.
+* `no_action`: Optional. Variables to be changed when player selects the no choice.
+* `yes_description`: Dialogue to play when the player selects the yes choice.
+* `no_description`: Dialogue to play when the player selects the no choice.
 * `play_on`: Optional. When given a number greater than zero, the event will be played on the given turn.
 
 ## Structure of the folder
