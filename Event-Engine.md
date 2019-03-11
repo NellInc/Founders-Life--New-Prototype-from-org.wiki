@@ -67,4 +67,4 @@ The entries in the index file areof the form, `["file_name", version]`. The vers
 * Player name can be added in the description by putting in `#NAME`.
 * To check if an event has been seen, this condition format can be used. `["ch_id:chapter", "event_id", "chose:(yes|no)"]`
 * To play event based on how much money has been earned this chapter, this condition format can be used. `["current:money", 2000, "greater"]`
-* To play event based on how much money has been earned this chapter, this condition format can be used. `["last:money", 2000, "greater"]`
+* To play event based on how much money has been earned last chapter, this condition format can be used. `["last:money", 2000, "greater"]`
