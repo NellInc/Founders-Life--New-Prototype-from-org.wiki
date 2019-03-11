@@ -28,7 +28,7 @@
     "yes_caption": "Yes",
     "no_caption": "No",
     "yes_description": {
-        "en": ["Yes Choice Description"]
+        "en": ["eileen::Yes Choice Description"]
     },
     "no_description": {
         "en": ["No Choice Description"]
@@ -60,3 +60,11 @@ Every chapter folder should contain an `index.json` file which is used for track
 ```
 
 The entries in the index file areof the form, `["file_name", version]`. The version will mostly be useful when we release the game and need to tweak an event. So instead of rechecking every event, we will just check if version code is changed and load only that event file.
+
+## Notes
+
+* Different character can be made to speak in an event by providing the character in the description in the form `"eileen::text to be spoken"`
+* Player name can be added in the description by putting in `#NAME~.
+* To check if an event has been seen, this condition format can be used. `["ch_id:chapter", "event_id", "chose:(yes|no)"]`
+* To play event based on how much money has been earned this chapter, this condition format can be used. `["current:money", 2000, "greater"]`
+* To play event based on how much money has been earned this chapter, this condition format can be used. `["last:money", 2000, "greater"]`
